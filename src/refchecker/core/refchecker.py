@@ -4889,6 +4889,7 @@ class ArxivReferenceChecker:
             except Exception as e:
                 logger.warning(f"LLM reference extraction failed: {e}")
 
+        fatal_error_before_deterministic = self.fatal_error
         if expected_numbered_count:
             deterministic_references = self._parse_references_regex('\n'.join(numbered_entries))
             if deterministic_references:
@@ -4897,7 +4898,23 @@ class ArxivReferenceChecker:
                     f"({len(deterministic_references)} references)"
                 )
                 return deterministic_references
-        
+
+        # Author-year (APA-style) lists: the usual format in psychology and
+        # the social sciences. Parsed deterministically so checking works
+        # without an LLM key.
+        from refchecker.utils.apa_parser import looks_like_author_year_list, parse_author_year_references
+        if looks_like_author_year_list(bibliography_text):
+            apa_references = parse_author_year_references(bibliography_text)
+            if apa_references:
+                logger.info(
+                    "Using deterministic author-year (APA) reference extraction "
+                    f"({len(apa_references)} references)"
+                )
+                # A failed numbered-list attempt above must not mark the
+                # paper as failed when the author-year parse succeeded.
+                self.fatal_error = fatal_error_before_deterministic
+                return apa_references
+
         if not self.llm_extractor:
             logger.warning("No LLM extractor configured for reference extraction")
             self.fatal_error = True
