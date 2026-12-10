@@ -112,3 +112,43 @@ def test_record_is_journal_item_detection():
     assert not _record_is_journal_item({"type": "book", "venue": "Lecture Notes in Psychology"})
     assert not _record_is_journal_item({"publicationTypes": ["Book"], "journal": {"name": "X"}})
     assert not _record_is_journal_item({"title": "No venue at all"})
+
+
+OPENALEX_REVIEW = {
+    "title": "Social Learning Theory",
+    "authors": [{"name": "W. David Pierce"}, {"name": "Albert Bandura"}],
+    "year": 1977,
+    "type": "article",
+    "primary_location": {"source": {"display_name": "The Canadian Journal of Sociology", "type": "journal"}},
+}
+
+
+def test_book_matched_to_openalex_review_is_rejected():
+    assert _guard(BOOK, OPENALEX_REVIEW) is True
+    assert _record_is_journal_item(dict(OPENALEX_REVIEW, type="book-review", primary_location={}))
+
+
+def test_book_matched_to_reviewer_first_record_without_venue_is_rejected():
+    """Semantic Scholar review records often carry no venue at all; the
+    reviewer is listed first and the book's author after."""
+    book = dict(BOOK, title="The psychology of interpersonal relations", authors=["Heider, F."], year=1958)
+    record = {"title": "The psychology of interpersonal relations", "year": 1958,
+              "authors": [{"name": "T. Newcomb"}, {"name": "F. Heider"}],
+              "venue": "", "journal": {"name": "", "volume": ""}, "publicationTypes": None}
+    assert _guard(book, record) is True
+
+
+def test_book_matched_to_same_title_by_other_authors_is_rejected():
+    book = dict(BOOK, title="Cognitive therapy of depression",
+                authors=["Beck, A. T.", "Rush, A. J.", "Shaw, B. F.", "Emery, G."], year=1979)
+    record = {"title": "Cognitive Therapy of Depression", "year": 1979, "venue": "",
+              "authors": [{"name": "Daniel R. Strunk"}, {"name": "Abby D. Adler"}, {"name": "S. Hollon"}]}
+    assert _guard(book, record) is True
+
+
+def test_book_record_with_the_cited_author_first_is_kept():
+    book = dict(BOOK, title="Cognitive therapy of depression", authors=["Beck, A. T."], year=1979)
+    record = {"title": "Cognitive Therapy of Depression", "year": 1979, "venue": "", "type": "book",
+              "authors": [{"name": "Aaron T. Beck"}, {"name": "A. John Rush"},
+                          {"name": "Brian F. Shaw"}, {"name": "Gary Emery"}]}
+    assert _guard(book, record) is False

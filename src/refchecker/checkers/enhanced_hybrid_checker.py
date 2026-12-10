@@ -97,10 +97,13 @@ def _record_is_journal_item(verified_data: Dict[str, Any]) -> bool:
 
     Crossref gives ``type`` ('journal-article') and ``container-title``;
     Semantic Scholar leaves ``venue`` empty for many reviews but fills
-    ``journal.name``; OpenAlex gives ``type`` and a venue."""
+    ``journal.name``; OpenAlex gives ``type`` ('article', 'book-review') and
+    the journal under ``primary_location.source``."""
     rtype = str(verified_data.get('type') or '').lower()
     if rtype in _BOOK_RECORD_TYPES:
         return False
+    if rtype == 'book-review':
+        return True
     pub_types = [str(t).lower() for t in (verified_data.get('publicationTypes') or [])]
     if any(t in ('book', 'booksection') for t in pub_types):
         return False
@@ -109,6 +112,10 @@ def _record_is_journal_item(verified_data: Dict[str, Any]) -> bool:
         or _venue_text(verified_data.get('journal'))
         or _venue_text(verified_data.get('venue'))
     )
+    if not journal:
+        source = (verified_data.get('primary_location') or {}).get('source') or {}
+        if isinstance(source, dict) and str(source.get('type') or 'journal').lower() == 'journal':
+            journal = _venue_text(source.get('display_name'))
     return bool(journal)
 
 
@@ -868,6 +875,26 @@ class EnhancedHybridReferenceChecker:
             surname_overlap = None
         else:
             surname_overlap = len(cited_surnames & actual_surnames)
+
+        # ── Book cited, record by someone else ──
+        # Same title but none of the cited authors: a different work (for a
+        # book the title alone is weak evidence: "Cognitive therapy of
+        # depression" is also a later chapter title). Reviewer listed first
+        # and the book's author after: a review record whose venue the
+        # database did not supply. Either way the book itself has not been
+        # found; let the remaining sources look for it.
+        if _cited_as_book(reference) and surname_overlap is not None:
+            actual_list = verified_data.get('authors') or []
+            first_actual = _surnames(actual_list[:1])
+            if surname_overlap == 0:
+                logger.debug(f"Enhanced Hybrid: wrong-paper on {api_name} — book cited, no cited author on record")
+                return True
+            if first_actual and not (first_actual & cited_surnames) and len(actual_list) > len(reference.get('authors') or []):
+                logger.debug(
+                    f"Enhanced Hybrid: wrong-paper on {api_name} — book cited, record lists an "
+                    f"extra first author (likely a review)"
+                )
+                return True
 
         # ── Title/venue helpers ──
         def _str(x):
