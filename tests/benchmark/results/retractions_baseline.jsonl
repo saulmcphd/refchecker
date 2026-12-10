@@ -1,0 +1,9 @@
+{"id": "X01", "label": "retracted", "flagged": false, "issue_types": [], "details": []}
+{"id": "X02", "label": "retracted", "flagged": false, "issue_types": [], "details": []}
+{"id": "X03", "label": "retracted", "flagged": false, "issue_types": [], "details": []}
+{"id": "X04", "label": "retracted", "flagged": false, "issue_types": ["author"], "details": ["Author count mismatch: 3 cited vs 2 correct:\n       cited:  Smeesters, Dirk and Liu, Jia\n       actual: Dirk Smeesters, Jia (Elke) Liu"]}
+{"id": "X05", "label": "retracted", "flagged": false, "issue_types": [], "details": []}
+{"id": "X06", "label": "retracted", "flagged": false, "issue_types": [], "details": []}
+{"id": "X07", "label": "not_retracted", "flagged": false, "issue_types": [], "details": []}
+{"id": "X08", "label": "not_retracted", "flagged": false, "issue_types": [], "details": []}
+{"id": "X09", "label": "not_retracted", "flagged": false, "issue_types": [], "details": []}

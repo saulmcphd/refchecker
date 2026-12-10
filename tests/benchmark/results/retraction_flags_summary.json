@@ -1,0 +1,171 @@
+{
+ "real_all": {
+  "n": 163,
+  "flagged_strict": 24,
+  "fp_rate_strict": 0.147,
+  "flagged_any": 33,
+  "fp_rate_any": 0.202,
+  "statuses": {
+   "verified": 130,
+   "error": 17,
+   "warning": 9,
+   "unverified": 6,
+   "hallucination": 1
+  }
+ },
+ "real_by_category": {
+  "article": {
+   "n": 50,
+   "flagged_strict": 3,
+   "fp_rate_strict": 0.06,
+   "flagged_any": 3,
+   "fp_rate_any": 0.06,
+   "statuses": {
+    "verified": 47,
+    "error": 3
+   }
+  },
+  "book": {
+   "n": 38,
+   "flagged_strict": 17,
+   "fp_rate_strict": 0.447,
+   "flagged_any": 26,
+   "fp_rate_any": 0.684,
+   "statuses": {
+    "error": 14,
+    "warning": 9,
+    "verified": 12,
+    "unverified": 2,
+    "hallucination": 1
+   }
+  },
+  "chapter": {
+   "n": 14,
+   "flagged_strict": 0,
+   "fp_rate_strict": 0.0,
+   "flagged_any": 0,
+   "fp_rate_any": 0.0,
+   "statuses": {
+    "verified": 14
+   }
+  },
+  "classic_article": {
+   "n": 35,
+   "flagged_strict": 0,
+   "fp_rate_strict": 0.0,
+   "flagged_any": 0,
+   "fp_rate_any": 0.0,
+   "statuses": {
+    "verified": 35
+   }
+  },
+  "non_english": {
+   "n": 18,
+   "flagged_strict": 4,
+   "fp_rate_strict": 0.222,
+   "flagged_any": 4,
+   "fp_rate_any": 0.222,
+   "statuses": {
+    "verified": 14,
+    "unverified": 4
+   }
+  },
+  "preprint": {
+   "n": 8,
+   "flagged_strict": 0,
+   "fp_rate_strict": 0.0,
+   "flagged_any": 0,
+   "fp_rate_any": 0.0,
+   "statuses": {
+    "verified": 8
+   }
+  }
+ },
+ "corrupted_by_type": {
+  "fabricated": {
+   "n": 12,
+   "detected_any": 12,
+   "detection_rate_any": 1.0,
+   "detected_strict": 12,
+   "detection_rate_strict": 1.0,
+   "detected_specific": 12,
+   "detection_rate_specific": 1.0,
+   "statuses": {
+    "unverified": 12
+   }
+  },
+  "swapped_authors": {
+   "n": 12,
+   "detected_any": 9,
+   "detection_rate_any": 0.75,
+   "detected_strict": 8,
+   "detection_rate_strict": 0.667,
+   "detected_specific": 8,
+   "detection_rate_specific": 0.667,
+   "statuses": {
+    "error": 4,
+    "hallucination": 4,
+    "warning": 1,
+    "verified": 3
+   }
+  },
+  "wrong_doi": {
+   "n": 12,
+   "detected_any": 12,
+   "detection_rate_any": 1.0,
+   "detected_strict": 12,
+   "detection_rate_strict": 1.0,
+   "detected_specific": 12,
+   "detection_rate_specific": 1.0,
+   "statuses": {
+    "error": 7,
+    "hallucination": 5
+   }
+  },
+  "wrong_journal": {
+   "n": 12,
+   "detected_any": 11,
+   "detection_rate_any": 0.917,
+   "detected_strict": 1,
+   "detection_rate_strict": 0.083,
+   "detected_specific": 11,
+   "detection_rate_specific": 0.917,
+   "statuses": {
+    "warning": 10,
+    "error": 1,
+    "verified": 1
+   }
+  },
+  "wrong_year": {
+   "n": 12,
+   "detected_any": 12,
+   "detection_rate_any": 1.0,
+   "detected_strict": 3,
+   "detection_rate_strict": 0.25,
+   "detected_specific": 10,
+   "detection_rate_specific": 0.833,
+   "statuses": {
+    "warning": 9,
+    "error": 1,
+    "unverified": 2
+   }
+  }
+ },
+ "corrupted_all": {
+  "n": 60,
+  "detected_any": 56,
+  "detection_rate_any": 0.933
+ },
+ "crashes": 0,
+ "not_extracted": 0,
+ "matched_sources_real": {
+  "CrossRef": 127,
+  "Semantic Scholar": 26,
+  "OpenAlex": 4,
+  "(none)": 6
+ },
+ "source_tree": "C:\\Users\\saulm\\Desktop\\Apps\\Citation-Checker\\rc-retraction\\src",
+ "input": "bib",
+ "label": "retraction_flags",
+ "seconds": 131
+}
