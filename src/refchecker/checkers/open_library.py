@@ -65,8 +65,10 @@ def _surname(name: str) -> str:
     return parts[-1] if parts else ""
 
 
-def _title_score(cited: str, doc: Dict[str, Any]) -> float:
+def _title_score(cited: str, doc: Dict[str, Any], cited_year: int = 0) -> float:
     title = str(doc.get("title") or "")
+    if not title:
+        return 0.0
     subtitle = str(doc.get("subtitle") or "")
     candidates = [title]
     if subtitle:
@@ -74,13 +76,14 @@ def _title_score(cited: str, doc: Dict[str, Any]) -> float:
     cited_forms = [cited]
     head = cited.split(":", 1)[0].strip()
     # "Attachment and loss: Vol. 1. Attachment" is often catalogued as
-    # "Attachment and loss". Only fall back to the main title when it is
-    # not a one-word generic phrase.
-    if head and head != cited and len(_norm(head).split()) >= 2:
-        cited_forms.append(head)
-    return max(
-        calculate_title_similarity(c, t) for c in cited_forms for t in candidates if c and t
-    ) if title else 0.0
+    # "Attachment and loss", and "Flow: The psychology of optimal
+    # experience" as "Flow". A one-word main title is too generic on its
+    # own, so it only counts when the cited year is one of the record's
+    # edition years.
+    if head and head != cited:
+        if len(_norm(head).split()) >= 2 or (cited_year and cited_year in _years(doc)):
+            cited_forms.append(head)
+    return max(calculate_title_similarity(c, t) for c in cited_forms for t in candidates if c and t)
 
 
 def _years(doc: Dict[str, Any]) -> List[int]:
@@ -143,12 +146,17 @@ class OpenLibraryChecker:
         if not docs and query_title != cited_title:
             docs = self.search(cited_title, first_surname)
 
+        try:
+            cited_year = int(reference.get("year") or 0)
+        except (TypeError, ValueError):
+            cited_year = 0
+
         best, best_score = None, 0.0
         for doc in docs:
             surnames = [_surname(a) for a in (doc.get("author_name") or [])]
             if first_surname not in surnames:
                 continue
-            score = _title_score(cited_title, doc)
+            score = _title_score(cited_title, doc, cited_year)
             if score > best_score:
                 best, best_score = doc, score
         if best is None or best_score < TITLE_MATCH_THRESHOLD:
@@ -156,15 +164,11 @@ class OpenLibraryChecker:
             return None, [], None
 
         # Prefer the record whose editions include the cited year.
-        try:
-            cited_year = int(reference.get("year") or 0)
-        except (TypeError, ValueError):
-            cited_year = 0
         if cited_year:
             for doc in docs:
                 if (doc is not best and cited_year in _years(doc)
                         and first_surname in [_surname(a) for a in (doc.get("author_name") or [])]
-                        and _title_score(cited_title, doc) >= TITLE_MATCH_THRESHOLD
+                        and _title_score(cited_title, doc, cited_year) >= TITLE_MATCH_THRESHOLD
                         and cited_year not in _years(best)):
                     best = doc
                     break

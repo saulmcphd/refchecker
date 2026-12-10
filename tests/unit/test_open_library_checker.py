@@ -121,3 +121,16 @@ def test_hybrid_checker_only_asks_open_library_for_books():
     hybrid.open_library.verify_reference.assert_called_once()
     assert data["_matched_database"] == "Open Library"
     assert url == "https://openlibrary.org/works/OL3356971W"
+
+
+FLOW = {"key": "/works/OL1", "title": "Flow", "author_name": ["Mihaly Csikszentmihalyi"],
+        "publish_year": [1990, 1991, 1997]}
+
+
+def test_one_word_main_title_needs_a_matching_edition_year():
+    ref = _book("Flow: The psychology of optimal experience", ["Csikszentmihalyi, M."], 1990)
+    data, errors, _ = _checker([FLOW]).verify_reference(ref)
+    assert data is not None and errors == []
+    ref_wrong_year = dict(ref, year=1985)
+    data, _, _ = _checker([FLOW]).verify_reference(ref_wrong_year)
+    assert data is None
