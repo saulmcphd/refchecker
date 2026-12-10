@@ -153,6 +153,7 @@ class EnhancedHybridReferenceChecker:
                  enable_arxiv_citation: bool = True,
                  enable_acl_anthology: bool = True,
                  enable_paperclip: Optional[bool] = None,
+                 enable_open_library: bool = True,
                  debug_mode: bool = False,
                  cache_dir: Optional[str] = None):
         """
@@ -167,6 +168,8 @@ class EnhancedHybridReferenceChecker:
             enable_crossref: Whether to use CrossRef API
             enable_arxiv_citation: Whether to use ArXiv Citation checker as authoritative source
             enable_acl_anthology: Whether to use ACL Anthology API
+            enable_open_library: Whether to look up cited books in Open Library
+                when no other source verified them
             debug_mode: Whether to enable debug logging
         """
         self.contact_email = contact_email
@@ -271,6 +274,16 @@ class EnhancedHybridReferenceChecker:
         self.datacite = self._initialize_checker(
             'datacite', 'DataCiteChecker', 'DataCite API'
         )
+
+        # Open Library: free, unauthenticated catalogue of books. Article
+        # databases index books poorly (older books, books without a DOI,
+        # non-English books), so correct book citations were ending up
+        # "unverified". Last resort, and only for references cited as books.
+        self.open_library = None
+        if enable_open_library:
+            self.open_library = self._initialize_checker(
+                'open_library', 'OpenLibraryChecker', 'Open Library API'
+            )
 
         # Paperclip is an OPTIONAL secondary tier — biomedical full-text
         # corpus (PMC, bioRxiv, medRxiv) plus arXiv. Auth-gated.
@@ -394,6 +407,7 @@ class EnhancedHybridReferenceChecker:
             'dblp': 'DBLP',
             'openreview': 'OpenReview',
             'acl_anthology': 'ACL Anthology',
+            'open_library': 'Open Library',
         }.get(api_name, api_name.replace('_', ' '))
 
     def _annotate_match_source(
@@ -2027,6 +2041,20 @@ class EnhancedHybridReferenceChecker:
             if dc_data:
                 logger.debug("Enhanced Hybrid: DataCite verification succeeded")
                 return dc_data, dc_errors, dc_url
+
+        # PHASE 3.6: Open Library fallback for books. Runs only for a
+        # reference cited as a whole book that no other source verified;
+        # the checker requires a close title AND first-author match.
+        if getattr(self, 'open_library', None) and _cited_as_book(reference):
+            self._append_attempted_api(attempted_apis, 'open_library')
+            try:
+                ol_data, ol_errors, ol_url = self.open_library.verify_reference(reference)
+            except Exception as exc:
+                logger.debug(f"Enhanced Hybrid: Open Library check failed: {exc}")
+                ol_data = None
+            if ol_data:
+                logger.debug("Enhanced Hybrid: Open Library verification succeeded")
+                return ol_data, ol_errors, ol_url
 
         # If all APIs failed, return unverified with source tracking metadata
         active_failures = [api for api in failed_apis if api.get('active', True)]
