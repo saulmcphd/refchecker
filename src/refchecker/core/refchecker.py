@@ -232,12 +232,9 @@ def resolve_input_spec(input_spec):
         return paper_id, None
 
     if os.path.exists(expanded_spec):
-        if not (expanded_spec.lower().endswith('.pdf') or
-                expanded_spec.lower().endswith('.tex') or
-                expanded_spec.lower().endswith('.txt') or
-                expanded_spec.lower().endswith('.bib')):
+        if not expanded_spec.lower().endswith(('.pdf', '.tex', '.txt', '.bib', '.docx')):
             raise ValueError(
-                "Unsupported file type. Supported formats: .pdf, .tex, .txt, .bib"
+                "Unsupported file type. Supported formats: .pdf, .tex, .txt, .bib, .docx"
             )
         return None, expanded_spec
 
@@ -1129,6 +1126,7 @@ class ArxivReferenceChecker:
                 self.is_latex = path.lower().endswith('.tex')
                 self.is_text_refs = path.lower().endswith('.txt')
                 self.is_bibtex = path.lower().endswith('.bib')
+                self.is_docx = path.lower().endswith('.docx')
                 self.canonical_url = path if is_url else None
                 self.external_paper_id = None
                 self.venue = ''
@@ -4223,6 +4221,8 @@ class ArxivReferenceChecker:
                         file_type = "BibTeX file"
                     elif file_ext == '.txt':
                         file_type = "text file"
+                    elif file_ext == '.docx':
+                        file_type = "Word document"
                     else:
                         file_type = "file"
                     logger.debug(f"Processing {file_type}: {resolved_local_path}")
@@ -6720,6 +6720,26 @@ class ArxivReferenceChecker:
                     self.last_bibliography_extraction_method = 'bib'
                 return references
         
+        # Word manuscript: read the reference list with the shared DOCX
+        # reader (same text the WebUI and bulk paths get), then parse it like
+        # a references text file.
+        if getattr(paper, 'is_docx', False):
+            from refchecker.utils.docx_utils import DocxReadError, extract_docx_references_text
+            try:
+                bibliography_text = extract_docx_references_text(paper.file_path)
+            except (DocxReadError, OSError) as e:
+                logger.error(f"Error reading Word document {paper.file_path}: {e}")
+                self._set_fatal_source_error(paper, f"Failed to read Word document ({e})", debug_mode=debug_mode)
+                return []
+            if not bibliography_text.strip():
+                logger.warning(f"No text found in Word document: {paper.file_path}")
+                self._set_fatal_source_error(paper, "No text found in Word document", debug_mode=debug_mode)
+                return []
+            references = self.parse_references(bibliography_text)
+            self.last_bibliography_extraction_method = 'docx'
+            logger.debug(f"Extracted {len(references)} references from Word document")
+            return references
+
         # Check if this is a text file containing references
         if hasattr(paper, 'is_text_refs') and paper.is_text_refs:
             # Read the text file directly - it should contain references
@@ -7773,7 +7793,7 @@ def main():
     parser.add_argument("--debug", action="store_true",
                         help="Run in debug mode with verbose logging")
     parser.add_argument("--paper", type=str,
-                        help="Validate a specific paper by ArXiv ID, URL, local PDF file path, local LaTeX file path, local text file containing references, or local BibTeX file")
+                        help="Validate a specific paper by ArXiv ID, URL, local PDF file path, local LaTeX file path, local text file containing references, local BibTeX file, or local Word (.docx) manuscript")
     parser.add_argument("--paper-list", type=str,
                         help="Path to a newline-delimited list of paper specs for bulk CLI scans")
     parser.add_argument("--openreview", type=str,
