@@ -134,7 +134,7 @@ LLM extraction is generally more accurate, but PDFs can fall back to GROBID when
 
 | Category | What it does |
 |----------|-------------|
-| **Input formats** | ArXiv IDs/URLs, PDFs, LaTeX (.tex), BibTeX (.bib/.bbl), plain text |
+| **Input formats** | ArXiv IDs/URLs, PDFs, LaTeX (.tex), BibTeX (.bib/.bbl), Word manuscripts (.docx), plain text |
 | **Verification sources** | Semantic Scholar, OpenAlex, CrossRef, DBLP, ACL Anthology, official USENIX Security proceedings |
 | **LLM extraction** | OpenAI, ChatGPT plan usage, Anthropic, Google, Azure, or local vLLM for parsing complex bibliographies |
 | **Metadata checks** | Titles, authors, years, venues, DOIs, ArXiv IDs, URLs |
@@ -372,10 +372,11 @@ See [web-ui/README.md](web-ui/README.md) for more.
 academic-refchecker --paper 1706.03762
 academic-refchecker --paper https://arxiv.org/abs/1706.03762
 
-# Local files (PDF, LaTeX, text, BibTeX)
+# Local files (PDF, LaTeX, text, BibTeX, Word)
 academic-refchecker --paper paper.pdf
 academic-refchecker --paper paper.tex
 academic-refchecker --paper refs.bib
+academic-refchecker --paper manuscript.docx   # reads the list under the "References" heading
 
 # With LLM extraction (recommended for complex bibliographies)
 academic-refchecker --paper paper.pdf --llm-provider anthropic
@@ -403,7 +404,7 @@ academic-refchecker --openreview aistats2025 --openreview-list-only --openreview
 
 ```
 Input (choose one):
-  --paper PAPER              ArXiv ID, URL, PDF, LaTeX, text, or BibTeX file
+  --paper PAPER              ArXiv ID, URL, PDF, LaTeX, text, BibTeX, or Word (.docx) file
   --paper-list PATH          Newline-delimited file of paper specs (URLs, IDs, paths)
   --openreview VENUE         Fetch papers from a supported OpenReview venue (iclr, icml, aistats, uai, corl)
   --openreview-status MODE   accepted (default) or submitted

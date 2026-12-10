@@ -1133,18 +1133,11 @@ def _maybe_convert_to_text(source_path: Path) -> Optional[Path]:
     try:
         text: Optional[str] = None
         if suffix == ".docx":
+            # Shared core reader: the CLI and bulk paths read .docx with the
+            # same function, so all three paths check the same reference list.
             try:
-                import zipfile
-                import xml.etree.ElementTree as ET
-                with zipfile.ZipFile(source_path) as zf:
-                    with zf.open("word/document.xml") as f:
-                        tree = ET.parse(f)
-                ns = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
-                paras = []
-                for p in tree.getroot().iter(f"{{{ns['w']}}}p"):
-                    chunks = [t.text or "" for t in p.iter(f"{{{ns['w']}}}t")]
-                    paras.append("".join(chunks))
-                text = "\n".join(paras)
+                from refchecker.utils.docx_utils import extract_docx_references_text
+                text = extract_docx_references_text(str(source_path))
             except Exception as e:
                 logger.warning("DOCX extraction failed for %s: %s", source_path.name, e)
         elif suffix == ".rtf":
