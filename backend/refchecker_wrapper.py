@@ -35,6 +35,7 @@ from backend.reference_status import classify_verification_result, split_errors_
 from refchecker.utils.text_utils import extract_latex_references
 from refchecker.utils.url_utils import extract_arxiv_id_from_url, construct_semantic_scholar_url
 from refchecker.utils.reference_fixups import fixup_reference_fields
+from refchecker.core.plain_language import explain_reference
 from refchecker.services.pdf_processor import PDFProcessor
 from refchecker.llm.base import create_llm_provider, ReferenceExtractor
 from refchecker.checkers.enhanced_hybrid_checker import EnhancedHybridReferenceChecker
@@ -1584,6 +1585,9 @@ class ProgressRefChecker:
             "enrichment": enrichment_payload,
             "corrected_reference": None,
             "hallucination_assessment": hallucination_assessment,
+            # Confidence level + plain-language reason + closest match, from
+            # the shared core so CLI, bulk and WebUI give the same text.
+            "plain_language": explain_reference(reference, verified_data, errors, hallucination_assessment),
             "_raw_errors": errors,  # Stashed for deferred hallucination check
             # Carry inline citation contexts ("which paper sentences cite
             # this ref") through to the FE result. Without these the

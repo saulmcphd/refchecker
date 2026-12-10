@@ -1243,6 +1243,14 @@ const ReferenceCard = memo(function ReferenceCard({ reference, index, displayInd
             </div>
           )}
 
+          {/* Plain-language reason and confidence level (shared core text) */}
+          {reference.plain_language && reference.plain_language.confidence !== 'high' && (
+            <div className="text-xs mt-1" style={{ color: 'var(--color-text-secondary)' }} data-testid="plain-language">
+              <span className="font-medium">{reference.plain_language.label}: </span>
+              {renderTextWithLinks(reference.plain_language.summary)}
+            </div>
+          )}
+
           {/* Hallucination assessment */}
           {reference.hallucination_assessment?.verdict === 'LIKELY' && !foundMetadataMatchesCitation && (
             <div className="flex items-start gap-2 text-xs mt-1" style={{ color: 'var(--color-hallucination)' }}>
