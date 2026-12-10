@@ -1,0 +1,272 @@
+2026-12-10 10:04:14,937 - INFO - Sequential processing mode enabled
+2026-12-10 10:04:14,937 - INFO - LLM-based reference extraction disabled via command line
+[1/224] R001  real      none            -> verified      CrossRef           Behavioral study of obedience
+[2/224] R002  real      none            -> verified      CrossRef           Studies of independence and conformity: I. A minor
+[3/224] R004  real      none            -> verified      CrossRef           The magical number seven, plus or minus two: Some 
+[4/224] R003  real      none            -> verified      CrossRef           Cognitive consequences of forced compliance
+[5/224] R005  real      none            -> verified      CrossRef           Judgment under uncertainty: Heuristics and biases
+[6/224] R006  real      none            -> verified      CrossRef           The nature of love
+[7/224] R007  real      none            -> verified      CrossRef           On being sane in insane places
+[8/224] R008  real      none            -> verified      CrossRef           Transmission of aggression through imitation of ag
+[9/224] R009  real      none            -> verified      CrossRef           Generalized expectancies for internal versus exter
+[10/224] R011  real      none            -> verified      CrossRef           Reconstruction of automobile destruction: An examp
+[11/224] R012  real      none            -> verified      CrossRef           Short-term retention of individual verbal items
+[12/224] R010  real      none            -> verified      CrossRef           Attachment, exploration, and separation: Illustrat
+[13/224] R013  real      none            -> verified      CrossRef           Levels of processing: A framework for memory resea
+[14/224] R014  real      none            -> verified      CrossRef           Failure to escape traumatic shock
+[15/224] R015  real      none            -> verified      CrossRef           Conditioned emotional reactions
+[16/224] R016  real      none            -> verified      CrossRef           The social readjustment rating scale
+[17/224] R017  real      none            -> verified      CrossRef           Bystander intervention in emergencies: Diffusion o
+[18/224] R019  real      none            -> verified      CrossRef           Studies of interference in serial verbal reactions
+[19/224] R020  real      none            -> verified      CrossRef           Telling more than we can know: Verbal reports on m
+[20/224] R021  real      none            -> verified      CrossRef           Cognitive, social, and physiological determinants 
+[21/224] R018  real      none            -> verified      CrossRef           Experiments in intergroup discrimination
+[22/224] R022  real      none            -> verified      CrossRef           Attitudinal effects of mere exposure
+[23/224] R023  real      none            -> verified      CrossRef           The measurement of psychological androgyny
+[24/224] R024  real      none            -> verified      CrossRef           An inventory for measuring depression
+[25/224] R025  real      none            -> verified      CrossRef           Controlled and automatic human information process
+[26/224] R026  real      none            -> verified      CrossRef           The information available in brief visual presenta
+[27/224] R028  real      none            -> verified      CrossRef           Encoding specificity and retrieval processes in ep
+[28/224] R029  real      none            -> verified      CrossRef           The "visual cliff"
+[29/224] R030  real      none            -> verified      CrossRef           Relation of cue to consequence in avoidance learni
+[30/224] R027  real      none            -> verified      CrossRef           Context-dependent memory in two natural environmen
+[31/224] R031  real      none            -> verified      CrossRef           Cognitive maps in rats and men
+[32/224] R032  real      none            -> verified      CrossRef           High-speed scanning in human memory
+[33/224] R034  real      none            -> verified      CrossRef           Metacognition and cognitive monitoring: A new area
+[34/224] R033  real      none            -> verified      CrossRef           Self-efficacy: Toward a unifying theory of behavio
+[35/224] R036  real      none            -> verified      CrossRef           Self-determination theory and the facilitation of 
+[36/224] R035  real      none            -> verified      CrossRef           Prospect theory: An analysis of decision under ris
+[37/224] R037  real      none            -> verified      CrossRef           The moderator-mediator variable distinction in soc
+[38/224] R038  real      none            -> verified      CrossRef           Using thematic analysis in psychology
+[39/224] R039  real      none            -> verified      CrossRef           Estimating the reproducibility of psychological sc
+[40/224] R040  real      none            -> verified      CrossRef           False-positive psychology: Undisclosed flexibility
+[41/224] R041  real      none            -> verified      CrossRef           A power primer
+[42/224] R043  real      none            -> verified      CrossRef           Common method biases in behavioral research: A cri
+[43/224] R044  real      none            -> verified      CrossRef           The theory of planned behavior
+[44/224] R045  real      none            -> error         CrossRef           The PHQ-9: Validity of a brief depression severity
+[45/224] R042  real      none            -> verified      CrossRef           Cutoff criteria for fit indexes in covariance stru
+[46/224] R046  real      none            -> verified      CrossRef           A brief measure for assessing generalized anxiety 
+[47/224] R047  real      none            -> verified      CrossRef           A global measure of perceived stress
+[48/224] R048  real      none            -> verified      CrossRef           Development and validation of brief measures of po
+[49/224] R049  real      none            -> verified      CrossRef           The Satisfaction With Life Scale
+[50/224] R050  real      none            -> verified      CrossRef           The need to belong: Desire for interpersonal attac
+[51/224] R051  real      none            -> verified      CrossRef           Culture and the self: Implications for cognition, 
+[52/224] R053  real      none            -> verified      CrossRef           Ego depletion: Is the active self a limited resour
+[53/224] R052  real      none            -> verified      CrossRef           Measuring individual differences in implicit cogni
+[54/224] R055  real      none            -> verified      CrossRef           Stereotype threat and the intellectual test perfor
+[55/224] R054  real      none            -> error         CrossRef           A multilab preregistered replication of the ego-de
+[56/224] R056  real      none            -> verified      CrossRef           The emerging field of emotion regulation: An integ
+[57/224] R057  real      none            -> verified      CrossRef           The role of positive emotions in positive psycholo
+[58/224] R059  real      none            -> verified      CrossRef           Romantic love conceptualized as an attachment proc
+[59/224] R058  real      none            -> verified      CrossRef           Positive psychology: An introduction
+[60/224] R061  real      none            -> verified      CrossRef           The episodic buffer: A new component of working me
+[61/224] R060  real      none            -> verified      CrossRef           Attachment styles among young adults: A test of a 
+[62/224] R062  real      none            -> verified      CrossRef           Unskilled and unaware of it: How difficulties in r
+[63/224] R064  real      none            -> verified      CrossRef           Delay of gratification in children
+[64/224] R063  real      none            -> verified      CrossRef           The framing of decisions and the psychology of cho
+[65/224] R066  real      none            -> verified      CrossRef           An alternative "description of personality": The B
+[66/224] R065  real      none            -> verified      CrossRef           Validation of the five-factor model of personality
+[67/224] R067  real      none            -> verified      CrossRef           Relationship of childhood abuse and household dysf
+[68/224] R069  real      none            -> verified      CrossRef           Power failure: Why small sample size undermines th
+[69/224] R070  real      none            -> verified      CrossRef           The weirdest people in the world?
+[70/224] R068  real      none            -> verified      CrossRef           The efficacy of cognitive behavioral therapy: A re
+[71/224] R071  real      none            -> verified      CrossRef           G*Power 3: A flexible statistical power analysis p
+[72/224] R073  real      none            -> verified      CrossRef           Grit: Perseverance and passion for long-term goals
+[73/224] R075  real      none            -> verified      CrossRef           The association between adolescent well-being and 
+[74/224] R072  real      none            -> verified      CrossRef           Feeling the future: Experimental evidence for anom
+[75/224] R074  real      none            -> verified      CrossRef           Increases in depressive symptoms, suicide-related 
+[76/224] R077  real      none            -> error         CrossRef           The new statistics: Why and how
+[77/224] R078  real      none            -> verified      CrossRef           The preregistration revolution
+[78/224] R076  real      none            -> verified      CrossRef           Why most published research findings are false
+[79/224] R079  real      none            -> verified      CrossRef           Calculating and reporting effect sizes to facilita
+[80/224] R081  real      none            -> verified      CrossRef           Stages and processes of self-change of smoking: To
+[81/224] R082  real      none            -> verified      CrossRef           Orienting of attention
+[82/224] R083  real      none            -> verified      CrossRef           Does the autistic child have a "theory of mind"?
+[83/224] R084  real      none            -> verified      CrossRef           Beliefs about beliefs: Representation and constrai
+[84/224] R080  real      none            -> verified      CrossRef           A focus theory of normative conduct: Recycling the
+[85/224] R085  real      none            -> verified      CrossRef           The statistical crisis in science
+2026-12-10 10:06:27,777 - WARNING - Failed to search CrossRef after 3 attempts
+[86/224] R086  real      none            -> error         Semantic Scholar   Attachment and loss: Vol. 1. Attachment
+[87/224] R088  real      none            -> error         CrossRef           Social learning theory
+[88/224] R087  real      none            -> warning       Semantic Scholar   A secure base: Parent-child attachment and healthy
+[89/224] R091  real      none            -> verified      CrossRef           A theory of cognitive dissonance
+[90/224] R093  real      none            -> verified      Semantic Scholar   Mind in society: The development of higher psychol
+[91/224] R092  real      none            -> verified      CrossRef           The origins of intelligence in children
+[92/224] R094  real      none            -> verified      Semantic Scholar   Motivation and personality
+[93/224] R089  real      none            -> warning       Semantic Scholar   Social foundations of thought and action: A social
+[94/224] R097  real      none            -> error         Semantic Scholar   Thinking, fast and slow
+[95/224] R095  real      none            -> verified      OpenAlex           On becoming a person: A therapist's view of psycho
+[96/224] R099  real      none            -> verified      CrossRef           Diagnostic and statistical manual of mental disord
+[97/224] R098  real      none            -> error         Semantic Scholar   Statistical power analysis for the behavioral scie
+[98/224] R090  real      none            -> warning       CrossRef           Self-efficacy: The exercise of control
+[99/224] R096  real      none            -> error         CrossRef           Science and human behavior
+[100/224] R102  real      none            -> verified      Semantic Scholar   Stress, appraisal, and coping
+[101/224] R101  real      none            -> error         CrossRef           The nature of prejudice
+[102/224] R105  real      none            -> verified      Semantic Scholar   The presentation of self in everyday life
+[103/224] R104  real      none            -> verified      OpenAlex           The ecology of human development: Experiments by n
+[104/224] R100  real      none            -> unverified                       Childhood and society
+[105/224] R103  real      none            -> hallucination CrossRef           Cognitive therapy of depression
+[106/224] R109  real      none            -> verified      CrossRef           Intrinsic motivation and self-determination in hum
+[107/224] R106  real      none            -> verified      CrossRef           The psychology of interpersonal relations
+[108/224] R107  real      none            -> error         CrossRef           Obedience to authority: An experimental view
+[109/224] R108  real      none            -> verified      OpenAlex           Helplessness: On depression, development, and deat
+[110/224] R110  real      none            -> warning       CrossRef           Flow: The psychology of optimal experience
+[111/224] R112  real      none            -> error         CrossRef           In a different voice: Psychological theory and wom
+[112/224] R113  real      none            -> error         CrossRef           Cognitive psychology
+[113/224] R111  real      none            -> unverified                       Patterns of attachment: A psychological study of t
+[114/224] R115  real      none            -> verified      CrossRef           Society and the adolescent self-image
+[115/224] R118  real      none            -> error         CrossRef           Mindblindness: An essay on autism and theory of mi
+[116/224] R116  real      none            -> error         CrossRef           The organization of behavior: A neuropsychological
+[117/224] R114  real      none            -> verified      OpenAlex           Experimental and quasi-experimental designs for ge
+[118/224] R119  real      none            -> error         CrossRef           Cognitive-behavioral treatment of borderline perso
+[119/224] R120  real      none            -> error         CrossRef           Motivational interviewing: Helping people change
+[120/224] R117  real      none            -> unverified                       The psychology of personal constructs
+2026-12-10 10:10:28,713 - ERROR - Failed to get paper by DOI after 3 attempts
+[121/224] R122  real      none            -> error         CrossRef           Personality and assessment
+[122/224] R125  real      none            -> verified      CrossRef           Human memory: A proposed system and its control pr
+[123/224] R126  real      none            -> verified      CrossRef           Working memory
+[124/224] R127  real      none            -> verified      CrossRef           The intuitive psychologist and his shortcomings: D
+[125/224] R128  real      none            -> verified      CrossRef           The elaboration likelihood model of persuasion
+[126/224] R129  real      none            -> verified      CrossRef           Self-perception theory
+[127/224] R130  real      none            -> verified      CrossRef           Universals in the content and structure of values:
+[128/224] R121  real      none            -> verified      OpenAlex           Acceptance and commitment therapy: An experiential
+[129/224] R132  real      none            -> verified      CrossRef           The psychology of self-affirmation: Sustaining the
+[130/224] R131  real      none            -> verified      CrossRef           Promotion and prevention: Regulatory focus as a mo
+[131/224] R133  real      none            -> verified      CrossRef           Multiple processes by which attitudes guide behavi
+[132/224] R134  real      none            -> verified      CrossRef           The causes and consequences of a need for self-est
+2026-12-10 10:11:05,720 - ERROR - Failed to get paper by DOI after 3 attempts
+[133/224] R124  real      none            -> unverified                       Using multivariate statistics
+2026-12-10 10:11:16,007 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:11:27,134 - ERROR - Failed to get paper by DOI after 3 attempts
+[134/224] R123  real      none            -> verified      CrossRef           Publication manual of the American Psychological A
+[135/224] R138  real      none            -> verified      CrossRef           The empirical exploration of intrinsic motivationa
+[136/224] R135  real      none            -> unverified                       An integrative theory of intergroup conflict
+[137/224] R139  real      none            -> verified      CrossRef           Méthodes nouvelles pour le diagnostic du niveau in
+[138/224] R136  real      none            -> unverified                       Procedures for identifying infants as disorganized
+[139/224] R141  real      none            -> verified      CrossRef           Untersuchungen zur Lehre von der Gestalt. II
+[140/224] R142  real      none            -> verified      CrossRef           Vorsatz, Wille und Bedürfnis
+[141/224] R143  real      none            -> verified      CrossRef           Directrices para la traducción y adaptación de los
+2026-12-10 10:12:07,674 - WARNING - Failed to search CrossRef after 3 attempts
+[142/224] R137  real      none            -> verified      OpenAlex           A theory of Pavlovian conditioning: Variations in 
+[143/224] R140  real      none            -> verified      OpenAlex           Das Behalten erledigter und unerledigter Handlunge
+[144/224] R145  real      none            -> verified      OpenAlex           Die Traumdeutung
+[145/224] R144  real      none            -> unverified                       Über das Gedächtnis: Untersuchungen zur experiment
+[146/224] R149  real      none            -> verified      CrossRef           The Generalizability Crisis
+[147/224] R150  real      none            -> verified      CrossRef           Using social and behavioural science to support CO
+[148/224] R151  real      none            -> verified      CrossRef           A Critique of the Random Intercept Cross-Lagged Pa
+[149/224] R152  real      none            -> verified      CrossRef           The JASP Guidelines for Conducting and Reporting a
+[150/224] R153  real      none            -> verified      CrossRef           Which Humans?
+[151/224] R154  real      none            -> verified      CrossRef           Functional fear predicts public health compliance 
+[152/224] R155  real      none            -> verified      CrossRef           Sample Size Justification
+[153/224] R156  real      none            -> verified      CrossRef           Beyond confidence: Development of a measure assess
+[154/224] R146  real      none            -> unverified                       La naissance de l'intelligence chez l'enfant
+[155/224] R157  real      none            -> verified      CrossRef           Screening psychischer Störungen mit dem “Gesundhei
+[156/224] R158  real      none            -> verified      CrossRef           Emotion Regulation Questionnaire – Eine deutschspr
+[157/224] R159  real      none            -> verified      CrossRef           Trierer Inventar zur Erfassung von chronischem Str
+[158/224] R160  real      none            -> verified      CrossRef           Diez pasos para la construcción de un test
+[159/224] R161  real      none            -> verified      CrossRef           Estratégias de aprendizagem e desempenho escolar: 
+[160/224] R163  real      none            -> verified      CrossRef           Une base de données lexicales du français contempo
+[161/224] R162  real      none            -> verified      CrossRef           Consciência metalingüística e alfabetização: um es
+[162/224] R164  real      none            -> verified      CrossRef           Le concept de coping
+[163/224] C001  corrupted wrong_year      -> warning       CrossRef           Judgment under uncertainty: Heuristics and biases
+[164/224] C002  corrupted wrong_year      -> warning       CrossRef           A power primer
+[165/224] C003  corrupted wrong_year      -> warning       CrossRef           Unskilled and unaware of it: How difficulties in r
+[166/224] C004  corrupted wrong_year      -> warning       CrossRef           The association between adolescent well-being and 
+[167/224] C005  corrupted wrong_year      -> warning       CrossRef           Conditioned emotional reactions
+[168/224] C006  corrupted wrong_year      -> warning       CrossRef           Self-efficacy: Toward a unifying theory of behavio
+[169/224] C007  corrupted wrong_year      -> error         Semantic Scholar   Attachment and loss: Vol. 1. Attachment
+[170/224] R147  real      none            -> unverified                       Intelligenzprüfungen an Menschenaffen
+[171/224] C010  corrupted wrong_year      -> warning       CrossRef           Working memory
+[172/224] C011  corrupted wrong_year      -> warning       CrossRef           Méthodes nouvelles pour le diagnostic du niveau in
+[173/224] C012  corrupted wrong_year      -> warning       CrossRef           The Generalizability Crisis
+[174/224] C013  corrupted swapped_authors -> error         CrossRef           The magical number seven, plus or minus two: Some 
+[175/224] C014  corrupted swapped_authors -> hallucination CrossRef           Telling more than we can know: Verbal reports on m
+[176/224] R148  real      none            -> unverified                       Le langage et la pensée chez l'enfant
+[177/224] C015  corrupted swapped_authors -> hallucination CrossRef           False-positive psychology: Undisclosed flexibility
+[178/224] C016  corrupted swapped_authors -> error         CrossRef           The theory of planned behavior
+[179/224] C017  corrupted swapped_authors -> hallucination CrossRef           Measuring individual differences in implicit cogni
+[180/224] C018  corrupted swapped_authors -> error         CrossRef           The emerging field of emotion regulation: An integ
+[181/224] C019  corrupted swapped_authors -> error         CrossRef           The episodic buffer: A new component of working me
+[182/224] C020  corrupted swapped_authors -> hallucination CrossRef           The efficacy of cognitive behavioral therapy: A re
+[183/224] C008  corrupted wrong_year      -> unverified                       A theory of cognitive dissonance
+[184/224] C022  corrupted swapped_authors -> verified      CrossRef           The elaboration likelihood model of persuasion
+[185/224] C023  corrupted swapped_authors -> verified      CrossRef           Directrices para la traducción y adaptación de los
+[186/224] C025  corrupted wrong_journal   -> warning       CrossRef           Behavioral study of obedience
+[187/224] C024  corrupted swapped_authors -> verified      CrossRef           Cognitive consequences of forced compliance
+[188/224] C009  corrupted wrong_year      -> unverified                       Thinking, fast and slow
+[189/224] C026  corrupted wrong_journal   -> warning       CrossRef           On being sane in insane places
+[190/224] C027  corrupted wrong_journal   -> warning       CrossRef           Reconstruction of automobile destruction: An examp
+[191/224] C028  corrupted wrong_journal   -> warning       CrossRef           Attitudinal effects of mere exposure
+[192/224] C029  corrupted wrong_journal   -> warning       CrossRef           Using thematic analysis in psychology
+[193/224] C030  corrupted wrong_journal   -> warning       CrossRef           Cutoff criteria for fit indexes in covariance stru
+[194/224] C031  corrupted wrong_journal   -> error         CrossRef           The PHQ-9: Validity of a brief depression severity
+[195/224] C032  corrupted wrong_journal   -> warning       CrossRef           The need to belong: Desire for interpersonal attac
+[196/224] C033  corrupted wrong_journal   -> warning       CrossRef           Romantic love conceptualized as an attachment proc
+[197/224] C034  corrupted wrong_journal   -> verified      CrossRef           Power failure: Why small sample size undermines th
+[198/224] C036  corrupted wrong_journal   -> warning       CrossRef           Emotion Regulation Questionnaire – Eine deutschspr
+[199/224] C035  corrupted wrong_journal   -> warning       CrossRef           Calculating and reporting effect sizes to facilita
+[200/224] C037  corrupted wrong_doi       -> error         CrossRef           Studies of independence and conformity: I. A minor
+[201/224] C038  corrupted wrong_doi       -> error         CrossRef           Levels of processing: A framework for memory resea
+[202/224] C039  corrupted wrong_doi       -> hallucination CrossRef           Cognitive, social, and physiological determinants 
+[203/224] C040  corrupted wrong_doi       -> error         CrossRef           The moderator-mediator variable distinction in soc
+[204/224] C041  corrupted wrong_doi       -> hallucination CrossRef           A brief measure for assessing generalized anxiety 
+[205/224] C042  corrupted wrong_doi       -> hallucination CrossRef           Ego depletion: Is the active self a limited resour
+[206/224] C043  corrupted wrong_doi       -> hallucination CrossRef           The framing of decisions and the psychology of cho
+[207/224] C045  corrupted wrong_doi       -> error         CrossRef           Why most published research findings are false
+[208/224] C046  corrupted wrong_doi       -> error         CrossRef           Intrinsic motivation and self-determination in hum
+[209/224] C047  corrupted wrong_doi       -> error         CrossRef           Promotion and prevention: Regulatory focus as a mo
+[210/224] C048  corrupted wrong_doi       -> error         CrossRef           Sample Size Justification
+[211/224] C044  corrupted wrong_doi       -> hallucination CrossRef           G*Power 3: A flexible statistical power analysis p
+2026-12-10 10:13:55,622 - ERROR - Failed to get paper by DOI after 3 attempts
+[212/224] C021  corrupted swapped_authors -> unverified                       Stress, appraisal, and coping
+2026-12-10 10:14:22,042 - ERROR - Failed to get paper by DOI after 3 attempts
+[213/224] F01   corrupted fabricated      -> unverified                       Attachment security moderates the effect of mindfu
+2026-12-10 10:14:31,058 - ERROR - Failed to get paper by DOI after 3 attempts
+[214/224] F03   corrupted fabricated      -> unverified                       Implicit theories of intelligence predict help-see
+2026-12-10 10:14:42,956 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:14:49,391 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:14:54,033 - ERROR - Failed to get paper by DOI after 3 attempts
+[215/224] F02   corrupted fabricated      -> unverified                       The temporal dynamics of ego depletion across self
+2026-12-10 10:15:00,977 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:15:11,527 - ERROR - Failed to get paper by DOI after 3 attempts
+[216/224] F05   corrupted fabricated      -> unverified                       Verbal satiation and the recall of emotionally ton
+2026-12-10 10:15:16,696 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:15:23,437 - ERROR - Failed to get paper by DOI after 3 attempts
+[217/224] F04   corrupted fabricated      -> unverified                       Social media comparison and body dissatisfaction i
+2026-12-10 10:15:32,911 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:15:42,997 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:15:54,964 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:15:55,256 - ERROR - Failed to get paper by DOI after 3 attempts
+[218/224] F06   corrupted fabricated      -> unverified                       Parental reflective functioning and toddler emotio
+[219/224] F08   corrupted fabricated      -> unverified                       Kognitive Belastung und die Abschwächung des Stroo
+2026-12-10 10:16:05,861 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:16:18,189 - ERROR - Failed to get paper by DOI after 3 attempts
+[220/224] F07   corrupted fabricated      -> unverified                       Moral licensing in prosocial spending: Evidence fr
+[221/224] F09   corrupted fabricated      -> unverified                       The anxious self: Cognitive models of worry and th
+2026-12-10 10:16:34,625 - ERROR - Failed to get paper by DOI after 3 attempts
+[222/224] F10   corrupted fabricated      -> unverified                       Developmental foundations of moral emotion: Shame,
+[223/224] F11   corrupted fabricated      -> unverified                       Shame, guilt, and the regulation of social behavio
+2026-12-10 10:17:11,483 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:17:22,237 - ERROR - Failed to get paper by DOI after 3 attempts
+2026-12-10 10:17:34,219 - ERROR - Failed to get paper by DOI after 3 attempts
+[224/224] F12   corrupted fabricated      -> unverified                       Large language models as simulated participants in
+
+=== baseline: real references (false positives) ===
+category           n  FP strict   FP any   statuses
+article           50       6.0%     6.0%   {'verified': 47, 'error': 3}
+book              38      50.0%    60.5%   {'error': 14, 'warning': 4, 'verified': 15, 'unverified': 4, 'hallucination': 1}
+chapter           14      14.3%    14.3%   {'verified': 12, 'unverified': 2}
+classic_article   35       0.0%     0.0%   {'verified': 35}
+non_english       18      22.2%    22.2%   {'verified': 14, 'unverified': 4}
+preprint           8       0.0%     0.0%   {'verified': 8}
+ALL              163      17.2%    19.6%   {'verified': 131, 'error': 17, 'warning': 4, 'unverified': 10, 'hallucination': 1}
+
+=== baseline: corrupted references (detection) ===
+error type          n     any  strict  specific   statuses
+fabricated         12  100.0%  100.0%    100.0%   {'unverified': 12}
+swapped_authors    12   75.0%   75.0%     66.7%   {'error': 4, 'hallucination': 4, 'unverified': 1, 'verified': 3}
+wrong_doi          12  100.0%  100.0%    100.0%   {'error': 7, 'hallucination': 5}
+wrong_journal      12   91.7%    8.3%     91.7%   {'warning': 10, 'error': 1, 'verified': 1}
+wrong_year         12  100.0%   25.0%     83.3%   {'warning': 9, 'error': 1, 'unverified': 2}
+crashes: 0
+elapsed 803s

@@ -1,0 +1,148 @@
+{
+ "real_all": {
+  "n": 163,
+  "flagged_strict": 163,
+  "fp_rate_strict": 1.0,
+  "flagged_any": 163,
+  "fp_rate_any": 1.0,
+  "statuses": {
+   "not_extracted": 163
+  }
+ },
+ "real_by_category": {
+  "article": {
+   "n": 50,
+   "flagged_strict": 50,
+   "fp_rate_strict": 1.0,
+   "flagged_any": 50,
+   "fp_rate_any": 1.0,
+   "statuses": {
+    "not_extracted": 50
+   }
+  },
+  "book": {
+   "n": 38,
+   "flagged_strict": 38,
+   "fp_rate_strict": 1.0,
+   "flagged_any": 38,
+   "fp_rate_any": 1.0,
+   "statuses": {
+    "not_extracted": 38
+   }
+  },
+  "chapter": {
+   "n": 14,
+   "flagged_strict": 14,
+   "fp_rate_strict": 1.0,
+   "flagged_any": 14,
+   "fp_rate_any": 1.0,
+   "statuses": {
+    "not_extracted": 14
+   }
+  },
+  "classic_article": {
+   "n": 35,
+   "flagged_strict": 35,
+   "fp_rate_strict": 1.0,
+   "flagged_any": 35,
+   "fp_rate_any": 1.0,
+   "statuses": {
+    "not_extracted": 35
+   }
+  },
+  "non_english": {
+   "n": 18,
+   "flagged_strict": 18,
+   "fp_rate_strict": 1.0,
+   "flagged_any": 18,
+   "fp_rate_any": 1.0,
+   "statuses": {
+    "not_extracted": 18
+   }
+  },
+  "preprint": {
+   "n": 8,
+   "flagged_strict": 8,
+   "fp_rate_strict": 1.0,
+   "flagged_any": 8,
+   "fp_rate_any": 1.0,
+   "statuses": {
+    "not_extracted": 8
+   }
+  }
+ },
+ "corrupted_by_type": {
+  "fabricated": {
+   "n": 12,
+   "detected_any": 0,
+   "detection_rate_any": 0.0,
+   "detected_strict": 0,
+   "detection_rate_strict": 0.0,
+   "detected_specific": 0,
+   "detection_rate_specific": 0.0,
+   "statuses": {
+    "not_extracted": 12
+   }
+  },
+  "swapped_authors": {
+   "n": 12,
+   "detected_any": 0,
+   "detection_rate_any": 0.0,
+   "detected_strict": 0,
+   "detection_rate_strict": 0.0,
+   "detected_specific": 0,
+   "detection_rate_specific": 0.0,
+   "statuses": {
+    "not_extracted": 12
+   }
+  },
+  "wrong_doi": {
+   "n": 12,
+   "detected_any": 0,
+   "detection_rate_any": 0.0,
+   "detected_strict": 0,
+   "detection_rate_strict": 0.0,
+   "detected_specific": 0,
+   "detection_rate_specific": 0.0,
+   "statuses": {
+    "not_extracted": 12
+   }
+  },
+  "wrong_journal": {
+   "n": 12,
+   "detected_any": 0,
+   "detection_rate_any": 0.0,
+   "detected_strict": 0,
+   "detection_rate_strict": 0.0,
+   "detected_specific": 0,
+   "detection_rate_specific": 0.0,
+   "statuses": {
+    "not_extracted": 12
+   }
+  },
+  "wrong_year": {
+   "n": 12,
+   "detected_any": 0,
+   "detection_rate_any": 0.0,
+   "detected_strict": 0,
+   "detection_rate_strict": 0.0,
+   "detected_specific": 0,
+   "detection_rate_specific": 0.0,
+   "statuses": {
+    "not_extracted": 12
+   }
+  }
+ },
+ "corrupted_all": {
+  "n": 60,
+  "detected_any": 0,
+  "detection_rate_any": 0.0
+ },
+ "crashes": 0,
+ "not_extracted": 224,
+ "matched_sources_real": {
+  "(none)": 163
+ },
+ "label": "baseline_apa",
+ "seconds": 0
+}

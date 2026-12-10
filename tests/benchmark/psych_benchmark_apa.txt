@@ -1,0 +1,447 @@
+Milgram, S. (1963). Behavioral study of obedience. Journal of Abnormal and Social Psychology, 67(4), 371-378. https://doi.org/10.1037/h0040525
+
+Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs: General and Applied, 70(9), 1-70. https://doi.org/10.1037/h0093718
+
+Festinger, L., & Carlsmith, J. M. (1959). Cognitive consequences of forced compliance. Journal of Abnormal and Social Psychology, 58(2), 203-210. https://doi.org/10.1037/h0041593
+
+Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 63(2), 81-97. https://doi.org/10.1037/h0043158
+
+Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131. https://doi.org/10.1126/science.185.4157.1124
+
+Harlow, H. F. (1958). The nature of love. American Psychologist, 13(12), 673-685. https://doi.org/10.1037/h0047884
+
+Rosenhan, D. L. (1973). On being sane in insane places. Science, 179(4070), 250-258. https://doi.org/10.1126/science.179.4070.250
+
+Bandura, A., Ross, D., & Ross, S. A. (1961). Transmission of aggression through imitation of aggressive models. Journal of Abnormal and Social Psychology, 63(3), 575-582. https://doi.org/10.1037/h0045925
+
+Rotter, J. B. (1966). Generalized expectancies for internal versus external control of reinforcement. Psychological Monographs: General and Applied, 80(1), 1-28. https://doi.org/10.1037/h0092976
+
+Ainsworth, M. D. S., & Bell, S. M. (1970). Attachment, exploration, and separation: Illustrated by the behavior of one-year-olds in a strange situation. Child Development, 41(1), 49-67. https://doi.org/10.2307/1127388
+
+Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Verbal Learning and Verbal Behavior, 13(5), 585-589. https://doi.org/10.1016/S0022-5371(74)80011-3
+
+Peterson, L., & Peterson, M. J. (1959). Short-term retention of individual verbal items. Journal of Experimental Psychology, 58(3), 193-198. https://doi.org/10.1037/h0049234
+
+Craik, F. I. M., & Lockhart, R. S. (1972). Levels of processing: A framework for memory research. Journal of Verbal Learning and Verbal Behavior, 11(6), 671-684. https://doi.org/10.1016/S0022-5371(72)80001-X
+
+Seligman, M. E. P., & Maier, S. F. (1967). Failure to escape traumatic shock. Journal of Experimental Psychology, 74(1), 1-9. https://doi.org/10.1037/h0024514
+
+Watson, J. B., & Rayner, R. (1920). Conditioned emotional reactions. Journal of Experimental Psychology, 3(1), 1-14. https://doi.org/10.1037/h0069608
+
+Holmes, T. H., & Rahe, R. H. (1967). The social readjustment rating scale. Journal of Psychosomatic Research, 11(2), 213-218. https://doi.org/10.1016/0022-3999(67)90010-4
+
+Darley, J. M., & Latane, B. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology, 8(4), 377-383. https://doi.org/10.1037/h0025589
+
+Tajfel, H. (1970). Experiments in intergroup discrimination. Scientific American, 223(5), 96-102. https://doi.org/10.1038/scientificamerican1170-96
+
+Stroop, J. R. (1935). Studies of interference in serial verbal reactions. Journal of Experimental Psychology, 18(6), 643-662. https://doi.org/10.1037/h0054651
+
+Nisbett, R. E., & Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. Psychological Review, 84(3), 231-259. https://doi.org/10.1037/0033-295X.84.3.231
+
+Schachter, S., & Singer, J. (1962). Cognitive, social, and physiological determinants of emotional state. Psychological Review, 69(5), 379-399. https://doi.org/10.1037/h0046234
+
+Zajonc, R. B. (1968). Attitudinal effects of mere exposure. Journal of Personality and Social Psychology, 9(2), 1-27. https://doi.org/10.1037/h0025848
+
+Bem, S. L. (1974). The measurement of psychological androgyny. Journal of Consulting and Clinical Psychology, 42(2), 155-162. https://doi.org/10.1037/h0036215
+
+Beck, A. T., Ward, C. H., Mendelson, M., Mock, J., & Erbaugh, J. (1961). An inventory for measuring depression. Archives of General Psychiatry, 4(6), 561-571. https://doi.org/10.1001/archpsyc.1961.01710120031004
+
+Shiffrin, R. M., & Schneider, W. (1977). Controlled and automatic human information processing: II. Perceptual learning, automatic attending and a general theory. Psychological Review, 84(2), 127-190. https://doi.org/10.1037/0033-295X.84.2.127
+
+Sperling, G. (1960). The information available in brief visual presentations. Psychological Monographs: General and Applied, 74(11), 1-29. https://doi.org/10.1037/h0093759
+
+Godden, D. R., & Baddeley, A. D. (1975). Context-dependent memory in two natural environments: On land and underwater. British Journal of Psychology, 66(3), 325-331. https://doi.org/10.1111/j.2044-8295.1975.tb01468.x
+
+Tulving, E., & Thomson, D. M. (1973). Encoding specificity and retrieval processes in episodic memory. Psychological Review, 80(5), 352-373. https://doi.org/10.1037/h0020071
+
+Gibson, E. J., & Walk, R. D. (1960). The "visual cliff". Scientific American, 202(4), 64-71. https://doi.org/10.1038/scientificamerican0460-64
+
+Garcia, J., & Koelling, R. A. (1966). Relation of cue to consequence in avoidance learning. Psychonomic Science, 4(3), 123-124. https://doi.org/10.3758/BF03342209
+
+Tolman, E. C. (1948). Cognitive maps in rats and men. Psychological Review, 55(4), 189-208. https://doi.org/10.1037/h0061626
+
+Sternberg, S. (1966). High-speed scanning in human memory. Science, 153(3736), 652-654. https://doi.org/10.1126/science.153.3736.652
+
+Bandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review, 84(2), 191-215. https://doi.org/10.1037/0033-295X.84.2.191
+
+Flavell, J. H. (1979). Metacognition and cognitive monitoring: A new area of cognitive-developmental inquiry. American Psychologist, 34(10), 906-911. https://doi.org/10.1037/0003-066X.34.10.906
+
+Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica, 47(2), 263-291. https://doi.org/10.2307/1914185
+
+Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68-78. https://doi.org/10.1037/0003-066X.55.1.68
+
+Baron, R. M., & Kenny, D. A. (1986). The moderator-mediator variable distinction in social psychological research: Conceptual, strategic, and statistical considerations. Journal of Personality and Social Psychology, 51(6), 1173-1182. https://doi.org/10.1037/0022-3514.51.6.1173
+
+Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77-101. https://doi.org/10.1191/1478088706qp063oa
+
+Open Science Collaboration (2015). Estimating the reproducibility of psychological science. Science, 349(6251), aac4716. https://doi.org/10.1126/science.aac4716
+
+Simmons, J. P., Nelson, L. D., & Simonsohn, U. (2011). False-positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant. Psychological Science, 22(11), 1359-1366. https://doi.org/10.1177/0956797611417632
+
+Cohen, J. (1992). A power primer. Psychological Bulletin, 112(1), 155-159. https://doi.org/10.1037/0033-2909.112.1.155
+
+Hu, L., & Bentler, P. M. (1999). Cutoff criteria for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives. Structural Equation Modeling: A Multidisciplinary Journal, 6(1), 1-55. https://doi.org/10.1080/10705519909540118
+
+Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y., & Podsakoff, N. P. (2003). Common method biases in behavioral research: A critical review of the literature and recommended remedies. Journal of Applied Psychology, 88(5), 879-903. https://doi.org/10.1037/0021-9010.88.5.879
+
+Ajzen, I. (1991). The theory of planned behavior. Organizational Behavior and Human Decision Processes, 50(2), 179-211. https://doi.org/10.1016/0749-5978(91)90020-T
+
+Kroenke, K., Spitzer, R. L., & Williams, J. B. W. (2001). The PHQ-9: Validity of a brief depression severity measure. Journal of General Internal Medicine, 16(9), 606-613. https://doi.org/10.1046/j.1525-1497.2001.016009606.x
+
+Spitzer, R. L., Kroenke, K., Williams, J. B. W., & Lowe, B. (2006). A brief measure for assessing generalized anxiety disorder: The GAD-7. Archives of Internal Medicine, 166(10), 1092-1097. https://doi.org/10.1001/archinte.166.10.1092
+
+Cohen, S., Kamarck, T., & Mermelstein, R. (1983). A global measure of perceived stress. Journal of Health and Social Behavior, 24(4), 385-396. https://doi.org/10.2307/2136404
+
+Watson, D., Clark, L. A., & Tellegen, A. (1988). Development and validation of brief measures of positive and negative affect: The PANAS scales. Journal of Personality and Social Psychology, 54(6), 1063-1070. https://doi.org/10.1037/0022-3514.54.6.1063
+
+Diener, E., Emmons, R. A., Larsen, R. J., & Griffin, S. (1985). The Satisfaction With Life Scale. Journal of Personality Assessment, 49(1), 71-75. https://doi.org/10.1207/s15327752jpa4901_13
+
+Baumeister, R. F., & Leary, M. R. (1995). The need to belong: Desire for interpersonal attachments as a fundamental human motivation. Psychological Bulletin, 117(3), 497-529. https://doi.org/10.1037/0033-2909.117.3.497
+
+Markus, H. R., & Kitayama, S. (1991). Culture and the self: Implications for cognition, emotion, and motivation. Psychological Review, 98(2), 224-253. https://doi.org/10.1037/0033-295X.98.2.224
+
+Greenwald, A. G., McGhee, D. E., & Schwartz, J. L. K. (1998). Measuring individual differences in implicit cognition: The implicit association test. Journal of Personality and Social Psychology, 74(6), 1464-1480. https://doi.org/10.1037/0022-3514.74.6.1464
+
+Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource?. Journal of Personality and Social Psychology, 74(5), 1252-1265. https://doi.org/10.1037/0022-3514.74.5.1252
+
+Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., Anggono, C. O., Batailler, C., Birt, A. R., Brand, R., Brandt, M. J., Brewer, G., & Bruyneel, S. (2016). A multilab preregistered replication of the ego-depletion effect. Perspectives on Psychological Science, 11(4), 546-573. https://doi.org/10.1177/1745691616652873
+
+Steele, C. M., & Aronson, J. (1995). Stereotype threat and the intellectual test performance of African Americans. Journal of Personality and Social Psychology, 69(5), 797-811. https://doi.org/10.1037/0022-3514.69.5.797
+
+Gross, J. J. (1998). The emerging field of emotion regulation: An integrative review. Review of General Psychology, 2(3), 271-299. https://doi.org/10.1037/1089-2680.2.3.271
+
+Fredrickson, B. L. (2001). The role of positive emotions in positive psychology: The broaden-and-build theory of positive emotions. American Psychologist, 56(3), 218-226. https://doi.org/10.1037/0003-066X.56.3.218
+
+Seligman, M. E. P., & Csikszentmihalyi, M. (2000). Positive psychology: An introduction. American Psychologist, 55(1), 5-14. https://doi.org/10.1037/0003-066X.55.1.5
+
+Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. Journal of Personality and Social Psychology, 52(3), 511-524. https://doi.org/10.1037/0022-3514.52.3.511
+
+Bartholomew, K., & Horowitz, L. M. (1991). Attachment styles among young adults: A test of a four-category model. Journal of Personality and Social Psychology, 61(2), 226-244. https://doi.org/10.1037/0022-3514.61.2.226
+
+Baddeley, A. (2000). The episodic buffer: A new component of working memory?. Trends in Cognitive Sciences, 4(11), 417-423. https://doi.org/10.1016/S1364-6613(00)01538-2
+
+Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121-1134. https://doi.org/10.1037/0022-3514.77.6.1121
+
+Tversky, A., & Kahneman, D. (1981). The framing of decisions and the psychology of choice. Science, 211(4481), 453-458. https://doi.org/10.1126/science.7455683
+
+Mischel, W., Shoda, Y., & Rodriguez, M. L. (1989). Delay of gratification in children. Science, 244(4907), 933-938. https://doi.org/10.1126/science.2658056
+
+McCrae, R. R., & Costa, P. T. (1987). Validation of the five-factor model of personality across instruments and observers. Journal of Personality and Social Psychology, 52(1), 81-90. https://doi.org/10.1037/0022-3514.52.1.81
+
+Goldberg, L. R. (1990). An alternative "description of personality": The Big-Five factor structure. Journal of Personality and Social Psychology, 59(6), 1216-1229. https://doi.org/10.1037/0022-3514.59.6.1216
+
+Felitti, V. J., Anda, R. F., Nordenberg, D., Williamson, D. F., Spitz, A. M., Edwards, V., Koss, M. P., & Marks, J. S. (1998). Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults: The Adverse Childhood Experiences (ACE) Study. American Journal of Preventive Medicine, 14(4), 245-258. https://doi.org/10.1016/S0749-3797(98)00017-8
+
+Hofmann, S. G., Asnaani, A., Vonk, I. J. J., Sawyer, A. T., & Fang, A. (2012). The efficacy of cognitive behavioral therapy: A review of meta-analyses. Cognitive Therapy and Research, 36(5), 427-440. https://doi.org/10.1007/s10608-012-9476-1
+
+Button, K. S., Ioannidis, J. P. A., Mokrysz, C., Nosek, B. A., Flint, J., Robinson, E. S. J., & Munafo, M. R. (2013). Power failure: Why small sample size undermines the reliability of neuroscience. Nature Reviews Neuroscience, 14(5), 365-376. https://doi.org/10.1038/nrn3475
+
+Henrich, J., Heine, S. J., & Norenzayan, A. (2010). The weirdest people in the world?. Behavioral and Brain Sciences, 33(2-3), 61-83. https://doi.org/10.1017/S0140525X0999152X
+
+Faul, F., Erdfelder, E., Lang, A.-G., & Buchner, A. (2007). G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. Behavior Research Methods, 39(2), 175-191. https://doi.org/10.3758/BF03193146
+
+Bem, D. J. (2011). Feeling the future: Experimental evidence for anomalous retroactive influences on cognition and affect. Journal of Personality and Social Psychology, 100(3), 407-425. https://doi.org/10.1037/a0021524
+
+Duckworth, A. L., Peterson, C., Matthews, M. D., & Kelly, D. R. (2007). Grit: Perseverance and passion for long-term goals. Journal of Personality and Social Psychology, 92(6), 1087-1101. https://doi.org/10.1037/0022-3514.92.6.1087
+
+Twenge, J. M., Joiner, T. E., Rogers, M. L., & Martin, G. N. (2018). Increases in depressive symptoms, suicide-related outcomes, and suicide rates among U.S. adolescents after 2010 and links to increased new media screen time. Clinical Psychological Science, 6(1), 3-17. https://doi.org/10.1177/2167702617723376
+
+Orben, A., & Przybylski, A. K. (2019). The association between adolescent well-being and digital technology use. Nature Human Behaviour, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
+
+Ioannidis, J. P. A. (2005). Why most published research findings are false. PLoS Medicine, 2(8), e124. https://doi.org/10.1371/journal.pmed.0020124
+
+Cumming, G. (2014). The new statistics: Why and how. Psychological Science, 25(1), 7-29. https://doi.org/10.1177/0956797613504966
+
+Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600-2606. https://doi.org/10.1073/pnas.1708274114
+
+Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. Frontiers in Psychology, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863
+
+Cialdini, R. B., Reno, R. R., & Kallgren, C. A. (1990). A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places. Journal of Personality and Social Psychology, 58(6), 1015-1026. https://doi.org/10.1037/0022-3514.58.6.1015
+
+Prochaska, J. O., & DiClemente, C. C. (1983). Stages and processes of self-change of smoking: Toward an integrative model of change. Journal of Consulting and Clinical Psychology, 51(3), 390-395. https://doi.org/10.1037/0022-006X.51.3.390
+
+Posner, M. I. (1980). Orienting of attention. Quarterly Journal of Experimental Psychology, 32(1), 3-25. https://doi.org/10.1080/00335558008248231
+
+Baron-Cohen, S., Leslie, A. M., & Frith, U. (1985). Does the autistic child have a "theory of mind"?. Cognition, 21(1), 37-46. https://doi.org/10.1016/0010-0277(85)90022-8
+
+Wimmer, H., & Perner, J. (1983). Beliefs about beliefs: Representation and constraining function of wrong beliefs in young children's understanding of deception. Cognition, 13(1), 103-128. https://doi.org/10.1016/0010-0277(83)90004-5
+
+Gelman, A., & Loken, E. (2014). The statistical crisis in science. American Scientist, 102(6), 460-465. https://doi.org/10.1511/2014.111.460
+
+Bowlby, J. (1969). Attachment and loss: Vol. 1. Attachment. Basic Books.
+
+Bowlby, J. (1988). A secure base: Parent-child attachment and healthy human development. Basic Books.
+
+Bandura, A. (1977). Social learning theory. Prentice Hall.
+
+Bandura, A. (1986). Social foundations of thought and action: A social cognitive theory. Prentice-Hall.
+
+Bandura, A. (1997). Self-efficacy: The exercise of control. W. H. Freeman.
+
+Festinger, L. (1957). A theory of cognitive dissonance. Stanford University Press.
+
+Piaget, J. (1952). The origins of intelligence in children. International Universities Press.
+
+Vygotsky, L. S. (1978). Mind in society: The development of higher psychological processes. Harvard University Press.
+
+Maslow, A. H. (1954). Motivation and personality. Harper & Row.
+
+Rogers, C. R. (1961). On becoming a person: A therapist's view of psychotherapy. Houghton Mifflin.
+
+Skinner, B. F. (1953). Science and human behavior. Macmillan.
+
+Kahneman, D. (2011). Thinking, fast and slow. Farrar, Straus and Giroux.
+
+Cohen, J. (1988). Statistical power analysis for the behavioral sciences (2nd ed.). Lawrence Erlbaum Associates.
+
+American Psychiatric Association (2013). Diagnostic and statistical manual of mental disorders (5th ed.). American Psychiatric Publishing. https://doi.org/10.1176/appi.books.9780890425596
+
+Erikson, E. H. (1950). Childhood and society. W. W. Norton.
+
+Allport, G. W. (1954). The nature of prejudice. Addison-Wesley.
+
+Lazarus, R. S., & Folkman, S. (1984). Stress, appraisal, and coping. Springer.
+
+Beck, A. T., Rush, A. J., Shaw, B. F., & Emery, G. (1979). Cognitive therapy of depression. Guilford Press.
+
+Bronfenbrenner, U. (1979). The ecology of human development: Experiments by nature and design. Harvard University Press.
+
+Goffman, E. (1959). The presentation of self in everyday life. Doubleday.
+
+Heider, F. (1958). The psychology of interpersonal relations. Wiley.
+
+Milgram, S. (1974). Obedience to authority: An experimental view. Harper & Row.
+
+Seligman, M. E. P. (1975). Helplessness: On depression, development, and death. W. H. Freeman.
+
+Deci, E. L., & Ryan, R. M. (1985). Intrinsic motivation and self-determination in human behavior. Plenum Press. https://doi.org/10.1007/978-1-4899-2271-7
+
+Csikszentmihalyi, M. (1990). Flow: The psychology of optimal experience. Harper & Row.
+
+Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of attachment: A psychological study of the strange situation. Lawrence Erlbaum Associates.
+
+Gilligan, C. (1982). In a different voice: Psychological theory and women's development. Harvard University Press.
+
+Neisser, U. (1967). Cognitive psychology. Appleton-Century-Crofts.
+
+Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Houghton Mifflin.
+
+Rosenberg, M. (1965). Society and the adolescent self-image. Princeton University Press.
+
+Hebb, D. O. (1949). The organization of behavior: A neuropsychological theory. Wiley.
+
+Kelly, G. A. (1955). The psychology of personal constructs. W. W. Norton.
+
+Baron-Cohen, S. (1995). Mindblindness: An essay on autism and theory of mind. MIT Press. https://doi.org/10.7551/mitpress/4635.001.0001
+
+Linehan, M. M. (1993). Cognitive-behavioral treatment of borderline personality disorder. Guilford Press.
+
+Miller, W. R., & Rollnick, S. (2013). Motivational interviewing: Helping people change (3rd ed.). Guilford Press.
+
+Hayes, S. C., Strosahl, K. D., & Wilson, K. G. (1999). Acceptance and commitment therapy: An experiential approach to behavior change. Guilford Press.
+
+Mischel, W. (1968). Personality and assessment. Wiley.
+
+American Psychological Association (2020). Publication manual of the American Psychological Association (7th ed.). American Psychological Association. https://doi.org/10.1037/0000165-000
+
+Tabachnick, B. G., & Fidell, L. S. (2013). Using multivariate statistics (6th ed.). Pearson.
+
+Atkinson, R. C., & Shiffrin, R. M. (1968). Human memory: A proposed system and its control processes. In Spence, K. W., & Spence, J. T. (Eds.), Psychology of Learning and Motivation (Vol. 2, pp. 89-195). Academic Press. https://doi.org/10.1016/S0079-7421(08)60422-3
+
+Baddeley, A. D., & Hitch, G. (1974). Working memory. In Bower, G. H. (Ed.), Psychology of Learning and Motivation (Vol. 8, pp. 47-89). Academic Press. https://doi.org/10.1016/S0079-7421(08)60452-1
+
+Ross, L. (1977). The intuitive psychologist and his shortcomings: Distortions in the attribution process. In Berkowitz, L. (Ed.), Advances in Experimental Social Psychology (Vol. 10, pp. 173-220). Academic Press. https://doi.org/10.1016/S0065-2601(08)60357-3
+
+Petty, R. E., & Cacioppo, J. T. (1986). The elaboration likelihood model of persuasion. In Berkowitz, L. (Ed.), Advances in Experimental Social Psychology (Vol. 19, pp. 123-205). Academic Press. https://doi.org/10.1016/S0065-2601(08)60214-2
+
+Bem, D. J. (1972). Self-perception theory. In Berkowitz, L. (Ed.), Advances in Experimental Social Psychology (Vol. 6, pp. 1-62). Academic Press. https://doi.org/10.1016/S0065-2601(08)60024-6
+
+Schwartz, S. H. (1992). Universals in the content and structure of values: Theoretical advances and empirical tests in 20 countries. In Zanna, M. P. (Ed.), Advances in Experimental Social Psychology (Vol. 25, pp. 1-65). Academic Press. https://doi.org/10.1016/S0065-2601(08)60281-6
+
+Higgins, E. T. (1998). Promotion and prevention: Regulatory focus as a motivational principle. In Zanna, M. P. (Ed.), Advances in Experimental Social Psychology (Vol. 30, pp. 1-46). Academic Press. https://doi.org/10.1016/S0065-2601(08)60381-0
+
+Steele, C. M. (1988). The psychology of self-affirmation: Sustaining the integrity of the self. In Berkowitz, L. (Ed.), Advances in Experimental Social Psychology (Vol. 21, pp. 261-302). Academic Press. https://doi.org/10.1016/S0065-2601(08)60229-4
+
+Fazio, R. H. (1990). Multiple processes by which attitudes guide behavior: The MODE model as an integrative framework. In Zanna, M. P. (Ed.), Advances in Experimental Social Psychology (Vol. 23, pp. 75-109). Academic Press. https://doi.org/10.1016/S0065-2601(08)60318-4
+
+Greenberg, J., Pyszczynski, T., & Solomon, S. (1986). The causes and consequences of a need for self-esteem: A terror management theory. In Baumeister, R. F. (Ed.), Public Self and Private Self (pp. 189-212). Springer. https://doi.org/10.1007/978-1-4613-9564-5_10
+
+Tajfel, H., & Turner, J. C. (1979). An integrative theory of intergroup conflict. In Austin, W. G., & Worchel, S. (Eds.), The social psychology of intergroup relations (pp. 33-47). Brooks/Cole.
+
+Main, M., & Solomon, J. (1990). Procedures for identifying infants as disorganized/disoriented during the Ainsworth Strange Situation. In Greenberg, M. T., Cicchetti, D., & Cummings, E. M. (Eds.), Attachment in the preschool years: Theory, research, and intervention (pp. 121-160). University of Chicago Press.
+
+Rescorla, R. A., & Wagner, A. R. (1972). A theory of Pavlovian conditioning: Variations in the effectiveness of reinforcement and nonreinforcement. In Black, A. H., & Prokasy, W. F. (Eds.), Classical conditioning II: Current research and theory (pp. 64-99). Appleton-Century-Crofts.
+
+Deci, E. L., & Ryan, R. M. (1980). The empirical exploration of intrinsic motivational processes. In Berkowitz, L. (Ed.), Advances in Experimental Social Psychology (Vol. 13, pp. 39-80). Academic Press. https://doi.org/10.1016/S0065-2601(08)60130-6
+
+Binet, A., & Simon, T. (1904). Méthodes nouvelles pour le diagnostic du niveau intellectuel des anormaux. L'Année psychologique, 11(1), 191-244. https://doi.org/10.3406/psy.1904.3675
+
+Zeigarnik, B. (1927). Das Behalten erledigter und unerledigter Handlungen. Psychologische Forschung, 9(1), 1-85.
+
+Wertheimer, M. (1923). Untersuchungen zur Lehre von der Gestalt. II. Psychologische Forschung, 4(1), 301-350. https://doi.org/10.1007/BF00410640
+
+Lewin, K. (1926). Vorsatz, Wille und Bedürfnis. Psychologische Forschung, 7(1), 330-385. https://doi.org/10.1007/BF02424365
+
+Muñiz, J., Elosua, P., & Hambleton, R. K. (2013). Directrices para la traducción y adaptación de los tests: segunda edición. Psicothema, 25(2), 151-157. https://doi.org/10.7334/psicothema2013.24
+
+Ebbinghaus, H. (1885). Über das Gedächtnis: Untersuchungen zur experimentellen Psychologie. Duncker & Humblot.
+
+Freud, S. (1900). Die Traumdeutung. Franz Deuticke.
+
+Piaget, J. (1936). La naissance de l'intelligence chez l'enfant. Delachaux et Niestlé.
+
+Köhler, W. (1921). Intelligenzprüfungen an Menschenaffen. Springer.
+
+Piaget, J. (1923). Le langage et la pensée chez l'enfant. Delachaux et Niestlé.
+
+Yarkoni, T. (2019). The Generalizability Crisis. PsyArXiv. https://doi.org/10.31234/osf.io/jqw35
+
+Van Bavel, J. J., Baicker, K., Boggio, P., Capraro, V., Cichocka, A., Crockett, M., Cikara, M., Crum, A., Douglas, K., Druckman, J., Drury, J., Dube, O., Ellemers, N., Finkel, E., Fowler, J., Gelfand, M., Han, S., Haslam, S. A., Jetten, J., ... Willer, R. (2020). Using social and behavioural science to support COVID-19 pandemic response. PsyArXiv. https://doi.org/10.31234/osf.io/y38m9
+
+Lüdtke, O., & Robitzsch, A. (2021). A Critique of the Random Intercept Cross-Lagged Panel Model. PsyArXiv. https://doi.org/10.31234/osf.io/6f85c
+
+van Doorn, J., van den Bergh, D., Bohm, U., Dablander, F., Derks, K., Draws, T., Etz, A., Evans, N. J., Gronau, Q. F., Haaf, J. M., Hinne, M., Kucharský, Š., Ly, A., Marsman, M., Matzke, D., Raj, A., Sarafoglou, A., Stefan, A. M., Voelkel, J. G., & Wagenmakers, E.-J. (2019). The JASP Guidelines for Conducting and Reporting a Bayesian Analysis. PsyArXiv. https://doi.org/10.31234/osf.io/yqxfr
+
+Atari, M., Xue, M. J., Park, P. S., Blasi, D. E., & Henrich, J. (2023). Which Humans?. PsyArXiv. https://doi.org/10.31234/osf.io/5b26t
+
+Harper, C. A., Satchell, L., Fido, D., & Latzman, R. D. (2020). Functional fear predicts public health compliance in the COVID-19 pandemic. PsyArXiv. https://doi.org/10.31234/osf.io/jkfu3
+
+Lakens, D. (2021). Sample Size Justification. PsyArXiv. https://doi.org/10.31234/osf.io/9d3yf
+
+Betsch, C., Schmid, P., Heinemeier, D., Korn, L., Holtmann, C., & Böhm, R. (2018). Beyond confidence: Development of a measure assessing the 5C psychological antecedents of vaccination. PsyArXiv. https://doi.org/10.31234/osf.io/ytb7w
+
+Gräfe, K., Zipfel, S., Herzog, W., & Löwe, B. (2004). Screening psychischer Störungen mit dem “Gesundheitsfragebogen für Patienten (PHQ-D)“. Diagnostica, 50(4), 171-181. https://doi.org/10.1026/0012-1924.50.4.171
+
+Abler, B., & Kessler, H. (2009). Emotion Regulation Questionnaire – Eine deutschsprachige Fassung des ERQ von Gross und John. Diagnostica, 55(3), 144-152. https://doi.org/10.1026/0012-1924.55.3.144
+
+Schulz, P., & Schlotz, W. (1999). Trierer Inventar zur Erfassung von chronischem Streß (TICS): Skalenkonstruktion, teststatistische Überprüfung und Validierung der Skala Arbeitsüberlastung. Diagnostica, 45(1), 8-19. https://doi.org/10.1026//0012-1924.45.1.8
+
+Muñiz, J., & Fonseca-Pedrero, E. (2019). Diez pasos para la construcción de un test. Psicothema, 1(31), 7-16. https://doi.org/10.7334/psicothema2018.291
+
+Boruchovitch, E. (1999). Estratégias de aprendizagem e desempenho escolar: considerações para a prática educacional. Psicologia: Reflexão e Crítica, 12(2), 361-376. https://doi.org/10.1590/s0102-79721999000200008
+
+Barrera, S. D., & Maluf, M. R. (2003). Consciência metalingüística e alfabetização: um estudo com crianças da primeira série do ensino fundamental. Psicologia: Reflexão e Crítica, 16(3), 491-502. https://doi.org/10.1590/s0102-79722003000300008
+
+New, B., Pallier, C., Ferrand, L., & Matos, R. (2001). Une base de données lexicales du français contemporain sur internet: LEXIQUE. L'année psychologique, 101(3), 447-462. https://doi.org/10.3406/psy.2001.1341
+
+Paulhan, I. (1992). Le concept de coping. L'année psychologique, 92(4), 545-557. https://doi.org/10.3406/psy.1992.29539
+
+Tversky, A., & Kahneman, D. (1977). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131. https://doi.org/10.1126/science.185.4157.1124
+
+Cohen, J. (1995). A power primer. Psychological Bulletin, 112(1), 155-159. https://doi.org/10.1037/0033-2909.112.1.155
+
+Kruger, J., & Dunning, D. (2003). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121-1134. https://doi.org/10.1037/0022-3514.77.6.1121
+
+Orben, A., & Przybylski, A. K. (2017). The association between adolescent well-being and digital technology use. Nature Human Behaviour, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
+
+Watson, J. B., & Rayner, R. (1925). Conditioned emotional reactions. Journal of Experimental Psychology, 3(1), 1-14. https://doi.org/10.1037/h0069608
+
+Bandura, A. (1982). Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review, 84(2), 191-215. https://doi.org/10.1037/0033-295X.84.2.191
+
+Bowlby, J. (1975). Attachment and loss: Vol. 1. Attachment. Basic Books.
+
+Festinger, L. (1962). A theory of cognitive dissonance. Stanford University Press.
+
+Kahneman, D. (2009). Thinking, fast and slow. Farrar, Straus and Giroux.
+
+Baddeley, A. D., & Hitch, G. (1978). Working memory. In Bower, G. H. (Ed.), Psychology of Learning and Motivation (Vol. 8, pp. 47-89). Academic Press. https://doi.org/10.1016/S0079-7421(08)60452-1
+
+Binet, A., & Simon, T. (1911). Méthodes nouvelles pour le diagnostic du niveau intellectuel des anormaux. L'Année psychologique, 11(1), 191-244. https://doi.org/10.3406/psy.1904.3675
+
+Yarkoni, T. (2016). The Generalizability Crisis. PsyArXiv. https://doi.org/10.31234/osf.io/jqw35
+
+Sperling, G. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 63(2), 81-97. https://doi.org/10.1037/h0043158
+
+Schachter, S., & Singer, J. (1977). Telling more than we can know: Verbal reports on mental processes. Psychological Review, 84(3), 231-259. https://doi.org/10.1037/0033-295X.84.3.231
+
+Beck, A. T., Ward, C. H., Mendelson, M., Mock, J., & Erbaugh, J. (2011). False-positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant. Psychological Science, 22(11), 1359-1366. https://doi.org/10.1177/0956797611417632
+
+Cohen, S., Kamarck, T., & Mermelstein, R. (1991). The theory of planned behavior. Organizational Behavior and Human Decision Processes, 50(2), 179-211. https://doi.org/10.1016/0749-5978(91)90020-T
+
+Watson, D., Clark, L. A., & Tellegen, A. (1998). Measuring individual differences in implicit cognition: The implicit association test. Journal of Personality and Social Psychology, 74(6), 1464-1480. https://doi.org/10.1037/0022-3514.74.6.1464
+
+Fredrickson, B. L. (1998). The emerging field of emotion regulation: An integrative review. Review of General Psychology, 2(3), 271-299. https://doi.org/10.1037/1089-2680.2.3.271
+
+Posner, M. I. (2000). The episodic buffer: A new component of working memory?. Trends in Cognitive Sciences, 4(11), 417-423. https://doi.org/10.1016/S1364-6613(00)01538-2
+
+McCrae, R. R., & Costa, P. T. (2012). The efficacy of cognitive behavioral therapy: A review of meta-analyses. Cognitive Therapy and Research, 36(5), 427-440. https://doi.org/10.1007/s10608-012-9476-1
+
+Folkman, S., & Lazarus, R. S. (1984). Stress, appraisal, and coping. Springer.
+
+Cacioppo, J. T., & Petty, R. E. (1986). The elaboration likelihood model of persuasion. In Berkowitz, L. (Ed.), Advances in Experimental Social Psychology (Vol. 19, pp. 123-205). Academic Press. https://doi.org/10.1016/S0065-2601(08)60214-2
+
+Elosua, P., Muñiz, J., & Hambleton, R. K. (2013). Directrices para la traducción y adaptación de los tests: segunda edición. Psicothema, 25(2), 151-157. https://doi.org/10.7334/psicothema2013.24
+
+Carlsmith, J. M., & Festinger, L. (1959). Cognitive consequences of forced compliance. Journal of Abnormal and Social Psychology, 58(2), 203-210. https://doi.org/10.1037/h0041593
+
+Milgram, S. (1963). Behavioral study of obedience. Journal of Personality and Social Psychology, 67(4), 371-378. https://doi.org/10.1037/h0040525
+
+Rosenhan, D. L. (1973). On being sane in insane places. Nature, 179(4070), 250-258. https://doi.org/10.1126/science.179.4070.250
+
+Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Experimental Psychology, 13(5), 585-589. https://doi.org/10.1016/S0022-5371(74)80011-3
+
+Zajonc, R. B. (1968). Attitudinal effects of mere exposure. Psychological Review, 9(2), 1-27. https://doi.org/10.1037/h0025848
+
+Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Psychological Methods, 3(2), 77-101. https://doi.org/10.1191/1478088706qp063oa
+
+Hu, L., & Bentler, P. M. (1999). Cutoff criteria for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives. Psychological Methods, 6(1), 1-55. https://doi.org/10.1080/10705519909540118
+
+Kroenke, K., Spitzer, R. L., & Williams, J. B. W. (2001). The PHQ-9: Validity of a brief depression severity measure. JAMA, 16(9), 606-613. https://doi.org/10.1046/j.1525-1497.2001.016009606.x
+
+Baumeister, R. F., & Leary, M. R. (1995). The need to belong: Desire for interpersonal attachments as a fundamental human motivation. Psychological Review, 117(3), 497-529. https://doi.org/10.1037/0033-2909.117.3.497
+
+Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. Journal of Social and Personal Relationships, 52(3), 511-524. https://doi.org/10.1037/0022-3514.52.3.511
+
+Button, K. S., Ioannidis, J. P. A., Mokrysz, C., Nosek, B. A., Flint, J., Robinson, E. S. J., & Munafo, M. R. (2013). Power failure: Why small sample size undermines the reliability of neuroscience. Nature Neuroscience, 14(5), 365-376. https://doi.org/10.1038/nrn3475
+
+Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. PLoS ONE, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863
+
+Abler, B., & Kessler, H. (2009). Emotion Regulation Questionnaire – Eine deutschsprachige Fassung des ERQ von Gross und John. Zeitschrift für Klinische Psychologie und Psychotherapie, 55(3), 144-152. https://doi.org/10.1026/0012-1924.55.3.144
+
+Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs: General and Applied, 70(9), 1-70. https://doi.org/10.1037/h0041593
+
+Craik, F. I. M., & Lockhart, R. S. (1972). Levels of processing: A framework for memory research. Journal of Verbal Learning and Verbal Behavior, 11(6), 671-684. https://doi.org/10.1037/h0047884
+
+Schachter, S., & Singer, J. (1962). Cognitive, social, and physiological determinants of emotional state. Psychological Review, 69(5), 379-399. https://doi.org/10.1037/h0045925
+
+Baron, R. M., & Kenny, D. A. (1986). The moderator-mediator variable distinction in social psychological research: Conceptual, strategic, and statistical considerations. Journal of Personality and Social Psychology, 51(6), 1173-1182. https://doi.org/10.1037/h0092976
+
+Spitzer, R. L., Kroenke, K., Williams, J. B. W., & Lowe, B. (2006). A brief measure for assessing generalized anxiety disorder: The GAD-7. Archives of Internal Medicine, 166(10), 1092-1097. https://doi.org/10.2307/1127388
+
+Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource?. Journal of Personality and Social Psychology, 74(5), 1252-1265. https://doi.org/10.1037/h0049234
+
+Tversky, A., & Kahneman, D. (1981). The framing of decisions and the psychology of choice. Science, 211(4481), 453-458. https://doi.org/10.1037/h0024514
+
+Faul, F., Erdfelder, E., Lang, A.-G., & Buchner, A. (2007). G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. Behavior Research Methods, 39(2), 175-191. https://doi.org/10.1016/0022-3999(67)90010-4
+
+Ioannidis, J. P. A. (2005). Why most published research findings are false. PLoS Medicine, 2(8), e124. https://doi.org/10.1037/h0025589
+
+Deci, E. L., & Ryan, R. M. (1985). Intrinsic motivation and self-determination in human behavior. Plenum Press. https://doi.org/10.1038/scientificamerican1170-96
+
+Higgins, E. T. (1998). Promotion and prevention: Regulatory focus as a motivational principle. In Zanna, M. P. (Ed.), Advances in Experimental Social Psychology (Vol. 30, pp. 1-46). Academic Press. https://doi.org/10.1037/h0054651
+
+Lakens, D. (2021). Sample Size Justification. PsyArXiv. https://doi.org/10.1037/h0036215
+
+Hendricks, M. L., & Okafor, T. J. (2016). Attachment security moderates the effect of mindfulness training on adolescent rumination: A randomized controlled trial. Journal of Consulting and Clinical Psychology, 84(7), 611-624.
+
+Vasquez-Lindqvist, R., Chen, H., & Barlow, P. E. (2019). The temporal dynamics of ego depletion across self-control domains: A multilevel meta-analysis. Psychological Bulletin, 145(9), 873-901. https://doi.org/10.1037/bul0000917
+
+Marchetti, L., & Sorensen, K. (2012). Implicit theories of intelligence predict help-seeking in first-generation university students. Journal of Educational Psychology, 104(3), 702-715.
+
+Okonkwo, A. C., Draper, J., & Linde, S. (2021). Social media comparison and body dissatisfaction in midlife women: A longitudinal network analysis. Clinical Psychological Science, 9(5), 845-861. https://doi.org/10.1177/21677026219912345
+
+Brennan, E. W. (1971). Verbal satiation and the recall of emotionally toned word lists. Journal of Experimental Psychology, 88(2), 214-221.
+
+Fairbairn, D. J., & Kowalczyk, M. (2014). Parental reflective functioning and toddler emotion regulation in low-income families: A cross-lagged study. Development and Psychopathology, 26(2), 417-431. https://doi.org/10.1017/S0954579499001234
+
+Lindgren, P. A., Mbeki, N., & Watts, C. (2017). Moral licensing in prosocial spending: Evidence from five preregistered experiments. Journal of Personality and Social Psychology, 113(6), 921-940. https://doi.org/10.1037/pspa0000987
+
+Achterberg, J. H., & Weißmann, U. (2010). Kognitive Belastung und die Abschwächung des Stroop-Effekts im höheren Lebensalter. Zeitschrift für Entwicklungspsychologie und Pädagogische Psychologie, 42(3), 141-152.
+
+Thornbury, S. R. (1998). The anxious self: Cognitive models of worry and their clinical application. Guilford Press.
+
+Maitland, E., & Groves, P. (2005). Developmental foundations of moral emotion: Shame, pride, and the growth of conscience. Cambridge University Press.
+
+Ruiz-Hallam, C. (2003). Shame, guilt, and the regulation of social behavior in early adolescence. In Dorsey, M. R., & Fenwick, L. (Eds.), Handbook of self-conscious emotions in development (pp. 211-239). Academic Press.
+
+Kessler-Moreau, A., & Ito, R. (2022). Large language models as simulated participants in moral dilemma research: A validation study. PsyArXiv. https://doi.org/10.31234/osf.io/zz9qk

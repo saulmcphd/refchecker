@@ -177,3 +177,8 @@ output/
 *.db-shm
 *.db-wal
 test_failure.txt
+
+# Psychology benchmark: data and results are tracked, the API cache is not
+!tests/benchmark/**
+tests/benchmark/.cache/
+tests/benchmark/**/__pycache__/

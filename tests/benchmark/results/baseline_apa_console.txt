@@ -1,0 +1,24 @@
+2026-12-10 10:19:32,851 - INFO - Sequential processing mode enabled
+2026-12-10 10:19:32,851 - INFO - LLM-based reference extraction disabled via command line
+2026-12-10 10:19:32,863 - WARNING - No LLM extractor configured for reference extraction
+APA text: 0 references extracted from 224 entries
+
+=== baseline_apa: real references (false positives) ===
+category           n  FP strict   FP any   statuses
+article           50     100.0%   100.0%   {'not_extracted': 50}
+book              38     100.0%   100.0%   {'not_extracted': 38}
+chapter           14     100.0%   100.0%   {'not_extracted': 14}
+classic_article   35     100.0%   100.0%   {'not_extracted': 35}
+non_english       18     100.0%   100.0%   {'not_extracted': 18}
+preprint           8     100.0%   100.0%   {'not_extracted': 8}
+ALL              163     100.0%   100.0%   {'not_extracted': 163}
+
+=== baseline_apa: corrupted references (detection) ===
+error type          n     any  strict  specific   statuses
+fabricated         12    0.0%    0.0%      0.0%   {'not_extracted': 12}
+swapped_authors    12    0.0%    0.0%      0.0%   {'not_extracted': 12}
+wrong_doi          12    0.0%    0.0%      0.0%   {'not_extracted': 12}
+wrong_journal      12    0.0%    0.0%      0.0%   {'not_extracted': 12}
+wrong_year         12    0.0%    0.0%      0.0%   {'not_extracted': 12}
+crashes: 0   not extracted from input: 224
+elapsed 0s
