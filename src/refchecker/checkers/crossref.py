@@ -70,6 +70,24 @@ def _normalize_crossref_work(work: Optional[Dict[str, Any]]) -> Optional[Dict[st
             normalized[key] = str(value[0]) if value else ''
     return normalized
 
+def _title_similarity_with_subtitle(cited_title: str, work: Dict[str, Any]) -> float:
+    """Similarity of a cited title to a CrossRef work, counting its subtitle.
+
+    CrossRef stores "The PHQ-9" as `title` and "Validity of a brief
+    depression severity measure" as `subtitle`. APA citations give the full
+    "Title: Subtitle", so comparing against `title` alone reported a title
+    mismatch on a correct reference. Score against both forms and keep the
+    better one, so a citation that omits the subtitle still matches too.
+    """
+    work_title = work.get('title', '') or ''
+    score = compare_titles_with_latex_cleaning(cited_title, work_title)
+    subtitle = (work.get('subtitle') or '').strip()
+    if subtitle and work_title:
+        full_title = f"{work_title.rstrip(' :')}: {subtitle}"
+        score = max(score, compare_titles_with_latex_cleaning(cited_title, full_title))
+    return score
+
+
 # Get configuration
 config = get_config()
 SIMILARITY_THRESHOLD = config["text_processing"]["similarity_threshold"]
@@ -652,7 +670,7 @@ class CrossRefReferenceChecker:
 
         work_data = _normalize_crossref_work(work_data)
         work_title = work_data.get('title', '')
-        if title and work_title and compare_titles_with_latex_cleaning(title, work_title) < SIMILARITY_THRESHOLD:
+        if title and work_title and _title_similarity_with_subtitle(title, work_data) < SIMILARITY_THRESHOLD:
             errors.append({
                 'error_type': 'title',
                 'error_details': format_title_mismatch(title, work_title),
