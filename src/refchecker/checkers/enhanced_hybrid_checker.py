@@ -72,6 +72,46 @@ def _venue_text(venue: Any) -> str:
     return str(venue).strip()
 
 
+_BOOK_RECORD_TYPES = {
+    'book', 'monograph', 'edited-book', 'reference-book', 'book-set',
+    'book-series', 'book-chapter', 'book-part', 'book-section', 'chapter',
+}
+
+
+def _cited_as_book(reference: Dict[str, Any]) -> bool:
+    """True when the citation is for a whole book (not a chapter or article).
+
+    Uses the BibTeX entry type or the parser's publication_type; failing
+    those, a publisher with no journal/venue."""
+    btype = str(reference.get('bibtex_type') or '').lower()
+    ptype = str(reference.get('publication_type') or '').lower()
+    if btype or ptype:
+        return btype == 'book' or ptype == 'book'
+    has_journal = _venue_text(reference.get('journal')) or _venue_text(reference.get('venue'))
+    return bool(reference.get('publisher')) and not has_journal
+
+
+def _record_is_journal_item(verified_data: Dict[str, Any]) -> bool:
+    """True when a database record is an item in a journal (an article or a
+    book review) rather than a book.
+
+    Crossref gives ``type`` ('journal-article') and ``container-title``;
+    Semantic Scholar leaves ``venue`` empty for many reviews but fills
+    ``journal.name``; OpenAlex gives ``type`` and a venue."""
+    rtype = str(verified_data.get('type') or '').lower()
+    if rtype in _BOOK_RECORD_TYPES:
+        return False
+    pub_types = [str(t).lower() for t in (verified_data.get('publicationTypes') or [])]
+    if any(t in ('book', 'booksection') for t in pub_types):
+        return False
+    journal = (
+        _venue_text(verified_data.get('container-title'))
+        or _venue_text(verified_data.get('journal'))
+        or _venue_text(verified_data.get('venue'))
+    )
+    return bool(journal)
+
+
 class EnhancedHybridReferenceChecker:
     """
     Enhanced hybrid reference checker with multiple API sources for improved reliability
@@ -750,6 +790,20 @@ class EnhancedHybridReferenceChecker:
                     return False
         except Exception:
             pass
+
+        # ── Book cited, journal item matched ──
+        # Title search for a book often returns a journal's REVIEW of that
+        # book (same title, reviewer listed as author, the journal as venue,
+        # the review's year). Comparing the citation against that record
+        # reports invented author/venue/year errors on a correct reference.
+        # A whole book is never a journal item, so reject the candidate and
+        # let the next source look for the book itself.
+        if _cited_as_book(reference) and _record_is_journal_item(verified_data):
+            logger.debug(
+                f"Enhanced Hybrid: wrong-paper on {api_name} — book cited, "
+                f"journal item matched (likely a book review)"
+            )
+            return True
 
         # ── Year-gap calculation ──
         try:
