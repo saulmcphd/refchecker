@@ -101,6 +101,13 @@ def _years(doc: Dict[str, Any]) -> List[int]:
     return sorted(years)
 
 
+def _cited_year(reference: Dict[str, Any]) -> int:
+    try:
+        return int(reference.get("year") or 0)
+    except (TypeError, ValueError):
+        return 0
+
+
 class OpenLibraryChecker:
     """Confirms cited books against Open Library catalogue records."""
 
@@ -130,48 +137,64 @@ class OpenLibraryChecker:
             return []
         return [d for d in docs if isinstance(d, dict)]
 
-    def verify_reference(
-        self, reference: Dict[str, Any]
-    ) -> Tuple[Optional[Dict[str, Any]], List[Dict[str, Any]], Optional[str]]:
+    def find_book(self, reference: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+        """Best catalogue record for a cited book, or None.
+
+        Requires a close title match and the cited first author among the
+        record's authors; prefers a record whose editions include the cited
+        year."""
         cited_title = str(reference.get("title") or "").strip()
         cited_authors = reference.get("authors") or []
         if not cited_title or not cited_authors:
-            return None, [], None
+            return None
         first_surname = _surname(cited_authors[0])
         if not first_surname:
-            return None, [], None
+            return None
 
         query_title = cited_title.split(":", 1)[0].strip() or cited_title
         docs = self.search(query_title, first_surname)
         if not docs and query_title != cited_title:
             docs = self.search(cited_title, first_surname)
 
-        try:
-            cited_year = int(reference.get("year") or 0)
-        except (TypeError, ValueError):
-            cited_year = 0
+        cited_year = _cited_year(reference)
+
+        def _author_ok(doc):
+            return first_surname in [_surname(a) for a in (doc.get("author_name") or [])]
 
         best, best_score = None, 0.0
         for doc in docs:
-            surnames = [_surname(a) for a in (doc.get("author_name") or [])]
-            if first_surname not in surnames:
+            if not _author_ok(doc):
                 continue
             score = _title_score(cited_title, doc, cited_year)
             if score > best_score:
                 best, best_score = doc, score
         if best is None or best_score < TITLE_MATCH_THRESHOLD:
             logger.debug(f"Open Library: no confident match for '{cited_title}' (best {best_score:.2f})")
-            return None, [], None
+            return None
 
-        # Prefer the record whose editions include the cited year.
-        if cited_year:
+        if cited_year and cited_year not in _years(best):
             for doc in docs:
-                if (doc is not best and cited_year in _years(doc)
-                        and first_surname in [_surname(a) for a in (doc.get("author_name") or [])]
-                        and _title_score(cited_title, doc, cited_year) >= TITLE_MATCH_THRESHOLD
-                        and cited_year not in _years(best)):
-                    best = doc
-                    break
+                if (doc is not best and cited_year in _years(doc) and _author_ok(doc)
+                        and _title_score(cited_title, doc, cited_year) >= TITLE_MATCH_THRESHOLD):
+                    return doc
+        return best
+
+    def edition_years(self, reference: Dict[str, Any]) -> List[int]:
+        """Publication years of every recorded edition of the cited book
+        (empty when Open Library has no confident match)."""
+        doc = self.find_book(reference)
+        return _years(doc) if doc else []
+
+    def verify_reference(
+        self, reference: Dict[str, Any]
+    ) -> Tuple[Optional[Dict[str, Any]], List[Dict[str, Any]], Optional[str]]:
+        best = self.find_book(reference)
+        if best is None:
+            return None, [], None
+        cited_title = str(reference.get("title") or "").strip()
+        cited_authors = reference.get("authors") or []
+        first_surname = _surname(cited_authors[0])
+        cited_year = _cited_year(reference)
 
         years = _years(best)
         authors = [str(a) for a in (best.get("author_name") or [])]

@@ -1696,6 +1696,11 @@ class EnhancedHybridReferenceChecker:
             verified_data, errors, url, reference,
         )
 
+        # Books are reprinted: a database may hold a later edition than the
+        # one cited. Drop a year mismatch on a cited book when the cited year
+        # is a recorded edition year.
+        errors = self._confirm_book_edition_year(reference, verified_data, errors)
+
         # Cross-attribution: after a primary match lands, ask the
         # secondary signal sources (Paperclip + Wikidata) whether they
         # also have this paper. Stamp the union as `_verified_by` so
@@ -1710,6 +1715,50 @@ class EnhancedHybridReferenceChecker:
                 logger.debug("Cross-attribution skipped: %s", e)
 
         return verified_data, errors, url
+
+    def _confirm_book_edition_year(
+        self,
+        reference: Dict[str, Any],
+        verified_data: Optional[Dict[str, Any]],
+        errors: List[Dict[str, Any]],
+    ) -> List[Dict[str, Any]]:
+        """Remove a year mismatch on a cited book whose cited year is the
+        year of a recorded edition (Open Library).
+
+        Article databases often hold one edition of a book (a 2008 reprint
+        of Bowlby's 1988 "A secure base", a 2009 reissue of Gilligan's 1982
+        "In a different voice") and report the citation's year as wrong. The
+        year issue is kept when the cited year matches no recorded edition,
+        so a genuinely wrong year is still reported."""
+        if not verified_data or not errors or not getattr(self, 'open_library', None):
+            return errors
+        if not _cited_as_book(reference) or verified_data.get('_matched_database') == 'Open Library':
+            return errors
+        year_issues = [
+            e for e in errors
+            if (e.get('error_type') or e.get('warning_type')) == 'year'
+        ]
+        if not year_issues:
+            return errors
+        try:
+            cited_year = int(reference.get('year') or 0)
+        except (TypeError, ValueError):
+            return errors
+        if not cited_year:
+            return errors
+        try:
+            editions = self.open_library.edition_years(reference)
+        except Exception as exc:
+            logger.debug(f"Enhanced Hybrid: Open Library edition lookup failed: {exc}")
+            return errors
+        if cited_year not in editions:
+            return errors
+        logger.debug(
+            f"Enhanced Hybrid: cited year {cited_year} is a recorded edition "
+            f"of the book; dropping the year mismatch"
+        )
+        verified_data['_edition_year_confirmed_by'] = 'Open Library'
+        return [e for e in errors if e not in year_issues]
 
     def _cross_verify_secondary(self, verified_data: Dict[str, Any], reference: Dict[str, Any]) -> None:
         """Ask Paperclip + Wikidata whether they also confirm the matched paper.

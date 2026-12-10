@@ -134,3 +134,38 @@ def test_one_word_main_title_needs_a_matching_edition_year():
     ref_wrong_year = dict(ref, year=1985)
     data, _, _ = _checker([FLOW]).verify_reference(ref_wrong_year)
     assert data is None
+
+
+def _hybrid_with_open_library(edition_years):
+    from refchecker.checkers.enhanced_hybrid_checker import EnhancedHybridReferenceChecker
+    hybrid = EnhancedHybridReferenceChecker.__new__(EnhancedHybridReferenceChecker)
+    hybrid.open_library = Mock(edition_years=Mock(return_value=edition_years))
+    return hybrid
+
+
+YEAR_WARNING = {"warning_type": "year", "warning_details": "Year mismatch", "ref_year_correct": 2008}
+AUTHOR_ERROR = {"error_type": "author", "error_details": "Author mismatch"}
+
+
+def test_year_mismatch_dropped_when_cited_year_is_a_recorded_edition():
+    hybrid = _hybrid_with_open_library([1988, 2005, 2008])
+    ref = _book("A secure base", ["Bowlby, J."], 1988)
+    record = {"title": "A Secure Base", "year": 2008, "_matched_database": "Semantic Scholar"}
+    errors = hybrid._confirm_book_edition_year(ref, record, [YEAR_WARNING, AUTHOR_ERROR])
+    assert errors == [AUTHOR_ERROR]
+    assert record["_edition_year_confirmed_by"] == "Open Library"
+
+
+def test_year_mismatch_kept_when_no_edition_has_the_cited_year():
+    hybrid = _hybrid_with_open_library([1988, 2005, 2008])
+    ref = _book("A secure base", ["Bowlby, J."], 1991)
+    record = {"title": "A Secure Base", "year": 2008, "_matched_database": "Semantic Scholar"}
+    assert hybrid._confirm_book_edition_year(ref, record, [YEAR_WARNING]) == [YEAR_WARNING]
+
+
+def test_edition_check_only_runs_for_books():
+    hybrid = _hybrid_with_open_library([2001])
+    article = {"title": "X", "authors": ["A, B."], "year": 2001, "bibtex_type": "article", "journal": "J"}
+    record = {"title": "X", "year": 2002, "_matched_database": "CrossRef"}
+    assert hybrid._confirm_book_edition_year(article, record, [YEAR_WARNING]) == [YEAR_WARNING]
+    hybrid.open_library.edition_years.assert_not_called()
