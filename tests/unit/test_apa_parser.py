@@ -69,7 +69,18 @@ def test_chapter_with_series_volume():
 def test_group_author_and_many_authors():
     assert parse_authors("American Psychological Association.") == ["American Psychological Association"]
     names = parse_authors("Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., ... Zwienenberg, M.")
-    assert names[0] == "Hagger, M. S." and names[-1] == "Zwienenberg, M." and len(names) == 4
+    assert names == ["Hagger, M. S.", "Chatzisarantis, N. L. D.", "Alberts, H.", "…", "Zwienenberg, M."]
+
+
+def test_truncated_apa7_author_list_is_not_a_count_mismatch():
+    """APA 7 elides authors 20..n-1; the checker must read that as 'et al.'."""
+    from refchecker.utils.text_utils import compare_authors
+    full = [f"Author{i} Person" for i in range(1, 43)]
+    cited = ", ".join(f"Author{i}, P." for i in range(1, 20)) + ", ... Author42, P."
+    names = parse_authors(cited)
+    assert names[19] == "…" and len(names) == 21
+    ok, msg = compare_authors(names, full)
+    assert ok, msg
 
 
 def test_hyphenated_and_accented_names():

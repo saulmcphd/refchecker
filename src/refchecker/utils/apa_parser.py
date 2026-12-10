@@ -104,8 +104,15 @@ def parse_authors(author_text: str) -> List[str]:
     t = _clean(author_text).rstrip(",").strip()
     t = re.sub(r"\s*\((?:Eds?|Hrsg|Coord)\.\)\s*\.?$", "", t)
     t = t.replace("…", "...")
-    # "..." before the final author (APA 7, 21+ authors) carries no names.
-    t = re.sub(r",?\s*\.\.\.\s*", ", ", t)
+    # APA 7 lists the first 19 authors, "...", then the final author when a
+    # work has 21 or more. Keep the elision as its own entry ("…"), which
+    # compare_authors treats like "et al.", so a truncated list is not
+    # reported as an author-count mismatch.
+    if re.search(r",?\s*\.\.\.\s*", t):
+        head, _, tail = re.split(r"(,?\s*\.\.\.\s*)", t, maxsplit=1)
+        before, after = parse_authors(head), parse_authors(tail)
+        if before:
+            return before + ["…"] + after
     t = re.sub(r",?\s*&\s*", ", ", t)
     t = re.sub(r",?\s+(?:and|und|et|y|e)\s+(?=[A-ZÀ-ÖØ-Þ])", ", ", t)
     people = [_clean(m.group("surname")).lstrip(", ") + ", " + _clean(m.group("initials"))
