@@ -4038,7 +4038,7 @@ class ArxivReferenceChecker:
                     error_type = error_entry['error_type']
                     if error_type == 'unverified':
                         emoji = "❓"
-                    elif error_type in ['year', 'venue']:  # Warning types
+                    elif error_type in ['year', 'venue', 'retracted', 'expression_of_concern']:  # Warning types
                         emoji = "⚠️"
                     elif error_type == 'url':  # Info type (ArXiv URL suggestion)
                         emoji = "ℹ️"

@@ -46,7 +46,7 @@ SIMILARITY_THRESHOLD = config["text_processing"]["similarity_threshold"]
 OPENALEX_WORK_FIELDS = (
     "id,doi,title,display_name,publication_year,authorships,type,open_access,"
     "primary_location,locations,referenced_works,ids,cited_by_count,concepts,"
-    "awards,funders,biblio,abstract_inverted_index,publication_date"
+    "awards,funders,biblio,abstract_inverted_index,publication_date,is_retracted"
 )
 
 class OpenAlexReferenceChecker:

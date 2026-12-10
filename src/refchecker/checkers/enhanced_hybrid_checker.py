@@ -1593,6 +1593,22 @@ class EnhancedHybridReferenceChecker:
             verified_data, errors, url, reference,
         )
 
+        # Retractions and expressions of concern on the matched work
+        # (Crossref `updated-by`, which carries Retraction Watch data, or
+        # OpenAlex `is_retracted`). Reported as a warning: the citation can
+        # be accurate, but the reader should know.
+        if isinstance(verified_data, dict) and getattr(self, 'enable_retraction_check', True):
+            try:
+                from refchecker.utils.retraction import find_retraction_issue
+                issue = find_retraction_issue(verified_data, reference, getattr(self, 'crossref', None))
+            except Exception as exc:
+                logger.debug(f"Enhanced Hybrid: retraction check skipped: {exc}")
+                issue = None
+            if issue and not any(
+                (e.get('warning_type') or e.get('error_type')) == issue['warning_type'] for e in errors
+            ):
+                errors = list(errors) + [issue]
+
         # Cross-attribution: after a primary match lands, ask the
         # secondary signal sources (Paperclip + Wikidata) whether they
         # also have this paper. Stamp the union as `_verified_by` so

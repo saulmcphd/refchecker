@@ -266,11 +266,21 @@ class CrossRefReferenceChecker:
 
     def get_work_by_doi(self, doi: str) -> Optional[Dict[str, Any]]:
         from refchecker.utils.cache_utils import cached_api_response, cache_api_response
+        # Per-run memo, so a DOI looked up during verification is not fetched
+        # again by later checks (e.g. the retraction check) when no on-disk
+        # cache is configured. Only found records are kept.
+        memo = self.__dict__.setdefault('_doi_memo', {})
+        memo_key = str(doi or '').strip().lower()
+        if memo_key in memo:
+            return _normalize_crossref_work(memo[memo_key])
         hit = cached_api_response(getattr(self, 'cache_dir', None), 'crossref', 'get_by_doi', doi)
         if hit is not None:
+            memo[memo_key] = hit
             return _normalize_crossref_work(hit)
         result = self._get_work_by_doi_uncached(doi)
         cache_api_response(getattr(self, 'cache_dir', None), 'crossref', 'get_by_doi', doi, result)
+        if result:
+            memo[memo_key] = result
         return _normalize_crossref_work(result)
 
     def _get_work_by_doi_uncached(self, doi: str) -> Optional[Dict[str, Any]]:
