@@ -152,3 +152,14 @@ def test_book_record_with_the_cited_author_first_is_kept():
               "authors": [{"name": "Aaron T. Beck"}, {"name": "A. John Rush"},
                           {"name": "Brian F. Shaw"}, {"name": "Gary Emery"}]}
     assert _guard(book, record) is False
+
+
+def test_book_matched_to_a_same_titled_chapter_is_rejected():
+    book = dict(BOOK, title="Cognitive therapy of depression",
+                authors=["Beck, A. T.", "Rush, A. J.", "Shaw, B. F.", "Emery, G."], year=1979)
+    chapter = {"title": "Cognitive Therapy of Depression", "year": 1979, "type": "book-chapter",
+               "container-title": "Cognitive-Behavioral Interventions",
+               "authors": [{"name": "Steven D. Hollon"}, {"name": "Aaron T. Beck"}]}
+    assert _guard(book, chapter) is True
+    cited_chapter = dict(book, bibtex_type="incollection", authors=["Hollon, S. D.", "Beck, A. T."])
+    assert _guard(cited_chapter, chapter) is False

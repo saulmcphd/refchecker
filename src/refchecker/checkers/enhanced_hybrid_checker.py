@@ -72,6 +72,8 @@ def _venue_text(venue: Any) -> str:
     return str(venue).strip()
 
 
+_CHAPTER_RECORD_TYPES = {'book-chapter', 'book-part', 'book-section', 'chapter'}
+
 _BOOK_RECORD_TYPES = {
     'book', 'monograph', 'edited-book', 'reference-book', 'book-set',
     'book-series', 'book-chapter', 'book-part', 'book-section', 'chapter',
@@ -810,6 +812,12 @@ class EnhancedHybridReferenceChecker:
                 f"Enhanced Hybrid: wrong-paper on {api_name} — book cited, "
                 f"journal item matched (likely a book review)"
             )
+            return True
+        # A chapter is not the book: "Cognitive therapy of depression" (Beck,
+        # Rush, Shaw & Emery, 1979) also matched a same-titled chapter by
+        # Hollon & Beck in another edited book.
+        if _cited_as_book(reference) and str(verified_data.get('type') or '').lower() in _CHAPTER_RECORD_TYPES:
+            logger.debug(f"Enhanced Hybrid: wrong-paper on {api_name} — book cited, chapter matched")
             return True
 
         # ── Year-gap calculation ──
