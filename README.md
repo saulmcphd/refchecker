@@ -1,3 +1,104 @@
+# RefChecker: Psychology Edition
+
+> A version of [RefChecker](https://github.com/markrussinovich/refchecker) by Mark Russinovich, adapted for **psychology and the social sciences**. It cuts false alarms on books, chapters, classic works and non-English sources. It also works **without a paid AI (LLM) key** and explains each result in plain language.
+>
+> Maintained by Saul McLeod (Chartered Psychologist). Same MIT licence as the original. The original project's README follows the section below.
+
+## Why this edition exists
+
+Reference checkers help catch citation errors and AI-invented references, but they were built mostly for computer-science papers. Run on psychology reference lists, the original tool often flagged **correct** references: on the benchmark below, about one in seven correct references, and almost half of correct books.
+
+The main reasons:
+
+- **Books matched to book reviews.** A search for Bowlby (1969) or Allport (1954) often returns a journal's *review* of the book. The tool then reported the reviewer as the "correct" author.
+- **Books, chapters and non-English works missing.** Many are absent from article databases, so classics such as Piaget (1936) or Ebbinghaus (1885) came back "unverified".
+- **APA reference lists unreadable without an AI key.** An APA-style list could not be read without a paid key, so the tool checked nothing.
+
+## What's different
+
+- **Books are matched correctly.** A cited book is no longer compared with a review of it, a chapter of the same name, or another author's work with the same title.
+- **Library catalogue fallback.** Books that article databases don't hold are looked up in [Open Library](https://openlibrary.org) (free). A book cited by its reprint or edition year is accepted when that edition exists.
+- **Subtitles.** Titles are compared with their subtitles, which Crossref stores separately ("The PHQ-9: Validity of a brief depression severity measure").
+- **APA reference lists without AI.** Author–year lists (articles, books, chapters, preprints) are read without any LLM.
+- **Word documents.** `.docx` manuscripts are accepted; the list under the "References" heading is checked.
+- **Retraction warnings.** Retracted papers and expressions of concern are flagged, using Crossref (with Retraction Watch data) and OpenAlex.
+- **Plain-language results.** Each flagged reference gets a confidence level and one sentence, for example: *"Found in CrossRef. Minor differences: the year (you cited 1977; the record says 1974)."*
+
+**"Not found" never means "fabricated".** It means none of the databases searched had the reference. Always check such references by hand.
+
+## Results on a psychology benchmark
+
+The benchmark is 224 labelled references: 164 real references, each verified against an independent record (one labelled "unsure" is not scored), plus 60 deliberately corrupted ones. Both versions ran without an LLM. Full details, data and scripts: [`tests/benchmark/`](tests/benchmark/) ([report](tests/benchmark/REPORT.md)).
+
+| | Original | This edition |
+|---|---|---|
+| Correct references wrongly flagged | 14.7% | **0.6%** |
+| Correct references flagged, including warnings | 19.6% | **1.2%** |
+| Correct **books** wrongly flagged | 44.7% | **0%** |
+| Correct **non-English** sources wrongly flagged | 22.2% | **0%** |
+| APA reference list read without an AI key | 0 of 224 | **224 of 224** |
+| Retracted papers flagged | 0 of 6 | **6 of 6** |
+| Fabricated references caught | 12 of 12 | 12 of 12 |
+| Wrong DOIs caught | 12 of 12 | 12 of 12 |
+| Wrong years caught | 12 of 12 | 11 of 12* |
+
+\*The one miss cites a year that matches a real reissue of the book.
+
+**Known gaps:**
+
+- Swapping the order of the first two authors usually goes unnoticed, in this edition and in the original.
+- A wrong journal produces only a warning.
+- The benchmark's APA text was generated cleanly, so expect lower extraction rates on messy real manuscripts.
+
+## Install
+
+You need **Python 3.11 or newer** ([download](https://www.python.org/downloads/)). Open a terminal (on Windows, "Command Prompt" or "PowerShell") and run:
+
+```
+pip install "academic-refchecker[webui] @ git+https://github.com/saulmcphd/refchecker.git@psychology-edition"
+```
+
+The desktop download buttons further down install the **original** RefChecker, not this edition.
+
+## Use
+
+Check a Word manuscript, a PDF, a BibTeX file or a plain-text reference list:
+
+```
+academic-refchecker --paper manuscript.docx
+academic-refchecker --paper references.txt
+academic-refchecker --paper refs.bib --report-file report.csv --report-format csv
+```
+
+Or open the web interface in your browser:
+
+```
+refchecker-webui
+```
+
+No AI key is needed. If you have one (OpenAI, Anthropic, Google), extraction from PDFs is better, and the extra AI-based checks for suspicious references become available. See the original documentation below.
+
+**Web interface note:** all the checking improvements apply in the web interface. However, the one-line plain-language explanation on each reference card only appears after the web interface is rebuilt (`cd web-ui && npm install && npm run build`). It is shown in the command-line tool and included in the web results data.
+
+## Reading the results
+
+| Confidence | Meaning | What to do |
+|---|---|---|
+| **High** | Found in a scholarly database; the details checked match | Nothing |
+| **Medium** | Found, with minor differences (often the year or journal), or confirmed only by a library catalogue | Glance at the difference |
+| **Low** | A matching record was found, but key details (authors, title, DOI) differ | Check against the original source |
+| **Not found** | None of the databases searched had it | Check by hand (library catalogue, Google Scholar). Not being found is **not** proof that it was invented |
+
+## Credits and licence
+
+- **Original tool:** [RefChecker](https://github.com/markrussinovich/refchecker) by Mark Russinovich and contributors. MIT licence; the original copyright notice is kept in [`LICENSE`](LICENSE).
+- **Upstream contributions:** each change in this edition is also on its own branch, with tests, so it can be offered back to the original project.
+- **Related forks:** [katalyst-education/refChecker_sourceVer](https://github.com/katalyst-education/refChecker_sourceVer) (book sources) and [ArioMoniri/refchecker](https://github.com/ArioMoniri/refchecker) (deterministic parsing, PubMed) work on similar problems.
+
+---
+
+*Original README:*
+
 # RefChecker
 
 <p align="center">
