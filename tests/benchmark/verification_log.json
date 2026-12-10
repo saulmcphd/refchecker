@@ -1,0 +1,3039 @@
+{
+ "R001": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Behavioral Study of obedience.",
+   "year": 1963,
+   "first_author": "Milgram",
+   "container": "The Journal of Abnormal and Social Psychology",
+   "volume": "67",
+   "page": "371-378",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1963, 'published-online': 1963, 'created': 2006} first_author_registry='Milgram'",
+  "checked": "2026-12-10"
+ },
+ "R002": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Studies of independence and conformity: I. A minority of one against a unanimous majority.",
+   "year": 1956,
+   "first_author": "Asch",
+   "container": "Psychological Monographs: General and Applied",
+   "volume": "70",
+   "page": "1-70",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1956, 'published-online': 1956, 'created': 2011} first_author_registry='Asch'",
+  "checked": "2026-12-10"
+ },
+ "R003": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Cognitive consequences of forced compliance.",
+   "year": 1959,
+   "first_author": "Festinger",
+   "container": "The Journal of Abnormal and Social Psychology",
+   "volume": "58",
+   "page": "203-210",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1959, 'published-online': 1959, 'created': 2006} first_author_registry='Festinger'",
+  "checked": "2026-12-10"
+ },
+ "R004": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information.",
+   "year": 1956,
+   "first_author": "Miller",
+   "container": "Psychological Review",
+   "volume": "63",
+   "page": "81-97",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1956, 'published-online': 1956, 'created': 2006} first_author_registry='Miller'",
+  "checked": "2026-12-10"
+ },
+ "R005": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Judgment under Uncertainty: Heuristics and Biases",
+   "year": 1974,
+   "first_author": "Tversky",
+   "container": "Science",
+   "volume": "185",
+   "page": "1124-1131",
+   "type": "journal-article",
+   "publisher": "American Association for the Advancement of Science (AAAS)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1974, 'published-print': 1974, 'created': 2006} first_author_registry='Tversky'",
+  "checked": "2026-12-10"
+ },
+ "R006": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The nature of love.",
+   "year": 1958,
+   "first_author": "Harlow",
+   "container": "American Psychologist",
+   "volume": "13",
+   "page": "673-685",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1958, 'published-online': 1958, 'created': 2006} first_author_registry='Harlow'",
+  "checked": "2026-12-10"
+ },
+ "R007": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "On Being Sane in Insane Places",
+   "year": 1973,
+   "first_author": "Rosenhan",
+   "container": "Science",
+   "volume": "179",
+   "page": "250-258",
+   "type": "journal-article",
+   "publisher": "American Association for the Advancement of Science (AAAS)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1973, 'published-print': 1973, 'created': 2006} first_author_registry='Rosenhan'",
+  "checked": "2026-12-10"
+ },
+ "R008": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Transmission of aggression through imitation of aggressive models.",
+   "year": 1961,
+   "first_author": "Bandura",
+   "container": "The Journal of Abnormal and Social Psychology",
+   "volume": "63",
+   "page": "575-582",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1961, 'published-online': 1961, 'created': 2006} first_author_registry='Bandura'",
+  "checked": "2026-12-10"
+ },
+ "R009": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Generalized expectancies for internal versus external control of reinforcement.",
+   "year": 1966,
+   "first_author": "Rotter",
+   "container": "Psychological Monographs: General and Applied",
+   "volume": "80",
+   "page": "1-28",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1966, 'published-online': 1966, 'created': 2011} first_author_registry='Rotter'",
+  "checked": "2026-12-10"
+ },
+ "R010": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Attachment, Exploration, and Separation: Illustrated by the Behavior of One-Year-Olds in a Strange Situation",
+   "year": 1970,
+   "first_author": "Ainsworth",
+   "container": "Child Development",
+   "volume": "41",
+   "page": "49",
+   "type": "journal-article",
+   "publisher": "Oxford University Press (OUP)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1970, 'published-print': 1970, 'created': 2006} first_author_registry='Ainsworth'",
+  "checked": "2026-12-10"
+ },
+ "R011": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Reconstruction of automobile destruction: An example of the interaction between language and memory",
+   "year": 1974,
+   "first_author": "Loftus",
+   "container": "Journal of Verbal Learning and Verbal Behavior",
+   "volume": "13",
+   "page": "585-589",
+   "type": "journal-article",
+   "publisher": "Elsevier BV"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1974, 'published-print': 1974, 'created': 2005} first_author_registry='Loftus'",
+  "checked": "2026-12-10"
+ },
+ "R012": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Short-term retention of individual verbal items.",
+   "year": 1959,
+   "first_author": "Peterson",
+   "container": "Journal of Experimental Psychology",
+   "volume": "58",
+   "page": "193-198",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1959, 'published-print': 1959, 'created': 2006} first_author_registry='Peterson'",
+  "checked": "2026-12-10"
+ },
+ "R013": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Levels of processing: A framework for memory research",
+   "year": 1972,
+   "first_author": "Craik",
+   "container": "Journal of Verbal Learning and Verbal Behavior",
+   "volume": "11",
+   "page": "671-684",
+   "type": "journal-article",
+   "publisher": "Elsevier BV"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1972, 'published-print': 1972, 'created': 2005} first_author_registry='Craik'",
+  "checked": "2026-12-10"
+ },
+ "R014": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Failure to escape traumatic shock.",
+   "year": 1967,
+   "first_author": "Seligman",
+   "container": "Journal of Experimental Psychology",
+   "volume": "74",
+   "page": "1-9",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1967, 'published-online': 1967, 'created': 2006} first_author_registry='Seligman'",
+  "checked": "2026-12-10"
+ },
+ "R015": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Conditioned emotional reactions.",
+   "year": 1920,
+   "first_author": "Watson",
+   "container": "Journal of Experimental Psychology",
+   "volume": "3",
+   "page": "1-14",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1920, 'published-online': 1920, 'created': 2006} first_author_registry='Watson'",
+  "checked": "2026-12-10"
+ },
+ "R016": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The social readjustment rating scale",
+   "year": 1967,
+   "first_author": "Holmes",
+   "container": "Journal of Psychosomatic Research",
+   "volume": "11",
+   "page": "213-218",
+   "type": "journal-article",
+   "publisher": "Elsevier BV"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1967, 'published-print': 1967, 'created': 2002} first_author_registry='Holmes'",
+  "checked": "2026-12-10"
+ },
+ "R017": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Bystander intervention in emergencies: Diffusion of responsibility.",
+   "year": 1968,
+   "first_author": "Darley",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "8",
+   "page": "377-383",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1968, 'published-online': 1968, 'created': 2006} first_author_registry='Darley'",
+  "checked": "2026-12-10"
+ },
+ "R018": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Experiments in Intergroup Discrimination",
+   "year": 1970,
+   "first_author": "Tajfel",
+   "container": "Scientific American",
+   "volume": "223",
+   "page": "96-102",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1970, 'published-print': 1970, 'created': 2010} first_author_registry='Tajfel'",
+  "checked": "2026-12-10"
+ },
+ "R019": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Studies of interference in serial verbal reactions.",
+   "year": 1935,
+   "first_author": "Stroop",
+   "container": "Journal of Experimental Psychology",
+   "volume": "18",
+   "page": "643-662",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1935, 'published-online': 1935, 'created': 2006} first_author_registry='Stroop'",
+  "checked": "2026-12-10"
+ },
+ "R020": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Telling more than we can know: Verbal reports on mental processes.",
+   "year": 1977,
+   "first_author": "Nisbett",
+   "container": "Psychological Review",
+   "volume": "84",
+   "page": "231-259",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1977, 'published-online': 1977, 'created': 2006} first_author_registry='Nisbett'",
+  "checked": "2026-12-10"
+ },
+ "R021": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Cognitive, social, and physiological determinants of emotional state.",
+   "year": 1962,
+   "first_author": "Schachter",
+   "container": "Psychological Review",
+   "volume": "69",
+   "page": "379-399",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1962, 'published-online': 1962, 'created': 2006} first_author_registry='Schachter'",
+  "checked": "2026-12-10"
+ },
+ "R022": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Attitudinal effects of mere exposure.",
+   "year": 1968,
+   "first_author": "Zajonc",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "9",
+   "page": "1-27",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1968, 'published-online': 1968, 'created': 2006} first_author_registry='Zajonc'",
+  "checked": "2026-12-10"
+ },
+ "R023": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The measurement of psychological androgyny.",
+   "year": 1974,
+   "first_author": "Bem",
+   "container": "Journal of Consulting and Clinical Psychology",
+   "volume": "42",
+   "page": "155-162",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1974, 'published-online': 1974, 'created': 2006} first_author_registry='Bem'",
+  "checked": "2026-12-10"
+ },
+ "R024": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "An Inventory for Measuring Depression",
+   "year": 1961,
+   "first_author": "BECK",
+   "container": "Archives of General Psychiatry",
+   "volume": "4",
+   "page": "561",
+   "type": "journal-article",
+   "publisher": "American Medical Association (AMA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1961, 'published-print': 1961, 'created': 2011} first_author_registry='BECK'",
+  "checked": "2026-12-10"
+ },
+ "R025": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Controlled and automatic human information processing: II. Perceptual learning, automatic attending and a general theory.",
+   "year": 1977,
+   "first_author": "Shiffrin",
+   "container": "Psychological Review",
+   "volume": "84",
+   "page": "127-190",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1977, 'published-online': 1977, 'created': 2006} first_author_registry='Shiffrin'",
+  "checked": "2026-12-10"
+ },
+ "R026": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The information available in brief visual presentations.",
+   "year": 1960,
+   "first_author": "Sperling",
+   "container": "Psychological Monographs: General and Applied",
+   "volume": "74",
+   "page": "1-29",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1960, 'published-online': 1960, 'created': 2011} first_author_registry='Sperling'",
+  "checked": "2026-12-10"
+ },
+ "R027": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "CONTEXT‐DEPENDENT MEMORY IN TWO NATURAL ENVIRONMENTS: ON LAND AND UNDERWATER",
+   "year": 1975,
+   "first_author": "GODDEN",
+   "container": "British Journal of Psychology",
+   "volume": "66",
+   "page": "325-331",
+   "type": "journal-article",
+   "publisher": "Wiley"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1975, 'published-print': 1975, 'published-online': 2011, 'created': 2011} first_author_registry='GODDEN'",
+  "checked": "2026-12-10"
+ },
+ "R028": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Encoding specificity and retrieval processes in episodic memory.",
+   "year": 1973,
+   "first_author": "Tulving",
+   "container": "Psychological Review",
+   "volume": "80",
+   "page": "352-373",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1973, 'published-online': 1973, 'created': 2006} first_author_registry='Tulving'",
+  "checked": "2026-12-10"
+ },
+ "R029": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The “Visual Cliff”",
+   "year": 1960,
+   "first_author": "Gibson",
+   "container": "Scientific American",
+   "volume": "202",
+   "page": "64-71",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1960, 'published-print': 1960, 'created': 2010} first_author_registry='Gibson'",
+  "checked": "2026-12-10"
+ },
+ "R030": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Relation of cue to consequence in avoidance learning",
+   "year": 1966,
+   "first_author": "Garcia",
+   "container": "Psychonomic Science",
+   "volume": "4",
+   "page": "123-124",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1966, 'published-print': 1966, 'published-online': 2014, 'created': 2014} first_author_registry='Garcia'",
+  "checked": "2026-12-10"
+ },
+ "R031": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Cognitive maps in rats and men.",
+   "year": 1948,
+   "first_author": "Tolman",
+   "container": "Psychological Review",
+   "volume": "55",
+   "page": "189-208",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1948, 'published-online': 1948, 'created': 2006} first_author_registry='Tolman'",
+  "checked": "2026-12-10"
+ },
+ "R032": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "High-Speed Scanning in Human Memory",
+   "year": 1966,
+   "first_author": "Sternberg",
+   "container": "Science",
+   "volume": "153",
+   "page": "652-654",
+   "type": "journal-article",
+   "publisher": "American Association for the Advancement of Science (AAAS)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1966, 'published-print': 1966, 'created': 2006} first_author_registry='Sternberg'",
+  "checked": "2026-12-10"
+ },
+ "R033": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+   "year": 1977,
+   "first_author": "Bandura",
+   "container": "Psychological Review",
+   "volume": "84",
+   "page": "191-215",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1977, 'published-online': 1977, 'created': 2006} first_author_registry='Bandura'",
+  "checked": "2026-12-10"
+ },
+ "R034": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry.",
+   "year": 1979,
+   "first_author": "Flavell",
+   "container": "American Psychologist",
+   "volume": "34",
+   "page": "906-911",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1979, 'published-online': 1979, 'created': 2006} first_author_registry='Flavell'",
+  "checked": "2026-12-10"
+ },
+ "R035": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Prospect Theory: An Analysis of Decision under Risk",
+   "year": 1979,
+   "first_author": "Kahneman",
+   "container": "Econometrica",
+   "volume": "47",
+   "page": "263",
+   "type": "journal-article",
+   "publisher": "JSTOR"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1979, 'published-print': 1979, 'created': 2006} first_author_registry='Kahneman'",
+  "checked": "2026-12-10"
+ },
+ "R036": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
+   "year": 2000,
+   "first_author": "Ryan",
+   "container": "American Psychologist",
+   "volume": "55",
+   "page": "68-78",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2000, 'published-online': 2000, 'created': 2005} first_author_registry='Ryan'",
+  "checked": "2026-12-10"
+ },
+ "R037": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The moderator–mediator variable distinction in social psychological research: Conceptual, strategic, and statistical considerations.",
+   "year": 1986,
+   "first_author": "Baron",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "51",
+   "page": "1173-1182",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1986, 'published-online': 1986, 'created': 2005} first_author_registry='Baron'",
+  "checked": "2026-12-10"
+ },
+ "R038": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Using thematic analysis in psychology",
+   "year": 2006,
+   "first_author": "Braun",
+   "container": "Qualitative Research in Psychology",
+   "volume": "3",
+   "page": "77-101",
+   "type": "journal-article",
+   "publisher": "Informa UK Limited"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2006, 'published-print': 2006, 'published-online': 2008, 'created': 2006} first_author_registry='Braun'",
+  "checked": "2026-12-10"
+ },
+ "R039": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Estimating the reproducibility of psychological science",
+   "year": 2015,
+   "first_author": "Open Science Collaboration",
+   "container": "Science",
+   "volume": "349",
+   "page": "",
+   "type": "journal-article",
+   "publisher": "American Association for the Advancement of Science (AAAS)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2015, 'published-print': 2015, 'created': 2015} first_author_registry='Open Science Collaboration'",
+  "checked": "2026-12-10"
+ },
+ "R040": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "False-Positive Psychology",
+   "year": 2011,
+   "first_author": "Simmons",
+   "container": "Psychological Science",
+   "volume": "22",
+   "page": "1359-1366",
+   "type": "journal-article",
+   "publisher": "SAGE Publications"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2011, 'published-print': 2011, 'published-online': 2011, 'created': 2011} first_author_registry='Simmons'",
+  "checked": "2026-12-10"
+ },
+ "R041": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "A power primer.",
+   "year": 1992,
+   "first_author": "Cohen",
+   "container": "Psychological Bulletin",
+   "volume": "112",
+   "page": "155-159",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1992, 'published-online': 1992, 'created': 2005} first_author_registry='Cohen'",
+  "checked": "2026-12-10"
+ },
+ "R042": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Cutoff criteria for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives",
+   "year": 1999,
+   "first_author": "Hu",
+   "container": "Structural Equation Modeling: A Multidisciplinary Journal",
+   "volume": "6",
+   "page": "1-55",
+   "type": "journal-article",
+   "publisher": "Informa UK Limited"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1999, 'published-print': 1999, 'created': 2009} first_author_registry='Hu'",
+  "checked": "2026-12-10"
+ },
+ "R043": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Common method biases in behavioral research: A critical review of the literature and recommended remedies.",
+   "year": 2003,
+   "first_author": "Podsakoff",
+   "container": "Journal of Applied Psychology",
+   "volume": "88",
+   "page": "879-903",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2003, 'published-online': 2003, 'created': 2003} first_author_registry='Podsakoff'",
+  "checked": "2026-12-10"
+ },
+ "R044": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The theory of planned behavior",
+   "year": 1991,
+   "first_author": "Ajzen",
+   "container": "Organizational Behavior and Human Decision Processes",
+   "volume": "50",
+   "page": "179-211",
+   "type": "journal-article",
+   "publisher": "Elsevier BV"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1991, 'published-print': 1991, 'created': 2004} first_author_registry='Ajzen'",
+  "checked": "2026-12-10"
+ },
+ "R045": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The PHQ-9",
+   "year": 2001,
+   "first_author": "Kroenke",
+   "container": "Journal of General Internal Medicine",
+   "volume": "16",
+   "page": "606-613",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2001, 'published-print': 2001, 'created': 2003} first_author_registry='Kroenke'",
+  "checked": "2026-12-10"
+ },
+ "R046": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "A Brief Measure for Assessing Generalized Anxiety Disorder",
+   "year": 2006,
+   "first_author": "Spitzer",
+   "container": "Archives of Internal Medicine",
+   "volume": "166",
+   "page": "1092",
+   "type": "journal-article",
+   "publisher": "American Medical Association (AMA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2006, 'published-print': 2006, 'created': 2006} first_author_registry='Spitzer'",
+  "checked": "2026-12-10"
+ },
+ "R047": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "A Global Measure of Perceived Stress",
+   "year": 1983,
+   "first_author": "Cohen",
+   "container": "Journal of Health and Social Behavior",
+   "volume": "24",
+   "page": "385",
+   "type": "journal-article",
+   "publisher": "SAGE Publications"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1983, 'published-print': 1983, 'created': 2006} first_author_registry='Cohen'",
+  "checked": "2026-12-10"
+ },
+ "R048": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Development and validation of brief measures of positive and negative affect: The PANAS scales.",
+   "year": 1988,
+   "first_author": "Watson",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "54",
+   "page": "1063-1070",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1988, 'published-online': 1988, 'created': 2005} first_author_registry='Watson'",
+  "checked": "2026-12-10"
+ },
+ "R049": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Satisfaction With Life Scale",
+   "year": 1985,
+   "first_author": "Diener",
+   "container": "Journal of Personality Assessment",
+   "volume": "49",
+   "page": "71-75",
+   "type": "journal-article",
+   "publisher": "Informa UK Limited"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1985, 'published-print': 1985, 'published-online': 2010, 'created': 2005} first_author_registry='Diener'",
+  "checked": "2026-12-10"
+ },
+ "R050": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The need to belong: Desire for interpersonal attachments as a fundamental human motivation.",
+   "year": 1995,
+   "first_author": "Baumeister",
+   "container": "Psychological Bulletin",
+   "volume": "117",
+   "page": "497-529",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1995, 'published-online': 1995, 'created': 2005} first_author_registry='Baumeister'",
+  "checked": "2026-12-10"
+ },
+ "R051": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Culture and the self: Implications for cognition, emotion, and motivation.",
+   "year": 1991,
+   "first_author": "Markus",
+   "container": "Psychological Review",
+   "volume": "98",
+   "page": "224-253",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1991, 'published-online': 1991, 'created': 2005} first_author_registry='Markus'",
+  "checked": "2026-12-10"
+ },
+ "R052": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Measuring individual differences in implicit cognition: The implicit association test.",
+   "year": 1998,
+   "first_author": "Greenwald",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "74",
+   "page": "1464-1480",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1998, 'published-online': 1998, 'created': 2005} first_author_registry='Greenwald'",
+  "checked": "2026-12-10"
+ },
+ "R053": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Ego depletion: Is the active self a limited resource?",
+   "year": 1998,
+   "first_author": "Baumeister",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "74",
+   "page": "1252-1265",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1998, 'published-online': 1998, 'created': 2005} first_author_registry='Baumeister'",
+  "checked": "2026-12-10"
+ },
+ "R054": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "A Multilab Preregistered Replication of the Ego-Depletion Effect",
+   "year": 2016,
+   "first_author": "Hagger",
+   "container": "Perspectives on Psychological Science",
+   "volume": "11",
+   "page": "546-573",
+   "type": "journal-article",
+   "publisher": "SAGE Publications"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2016, 'published-print': 2016, 'published-online': 2016, 'created': 2016} first_author_registry='Hagger'",
+  "checked": "2026-12-10"
+ },
+ "R055": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Stereotype threat and the intellectual test performance of African Americans.",
+   "year": 1995,
+   "first_author": "Steele",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "69",
+   "page": "797-811",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1995, 'published-online': 1995, 'created': 2005} first_author_registry='Steele'",
+  "checked": "2026-12-10"
+ },
+ "R056": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Emerging Field of Emotion Regulation: An Integrative Review",
+   "year": 1998,
+   "first_author": "Gross",
+   "container": "Review of General Psychology",
+   "volume": "2",
+   "page": "271-299",
+   "type": "journal-article",
+   "publisher": "SAGE Publications"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1998, 'published-print': 1998, 'published-online': 1998, 'created': 2005} first_author_registry='Gross'",
+  "checked": "2026-12-10"
+ },
+ "R057": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The role of positive emotions in positive psychology: The broaden-and-build theory of positive emotions.",
+   "year": 2001,
+   "first_author": "Fredrickson",
+   "container": "American Psychologist",
+   "volume": "56",
+   "page": "218-226",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2001, 'published-online': 2001, 'created': 2005} first_author_registry='Fredrickson'",
+  "checked": "2026-12-10"
+ },
+ "R058": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Positive psychology: An introduction.",
+   "year": 2000,
+   "first_author": "Seligman",
+   "container": "American Psychologist",
+   "volume": "55",
+   "page": "5-14",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2000, 'published-online': 2000, 'created': 2005} first_author_registry='Seligman'",
+  "checked": "2026-12-10"
+ },
+ "R059": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Romantic love conceptualized as an attachment process.",
+   "year": 1987,
+   "first_author": "Hazan",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "52",
+   "page": "511-524",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1987, 'published-online': 1987, 'created': 2005} first_author_registry='Hazan'",
+  "checked": "2026-12-10"
+ },
+ "R060": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Attachment styles among young adults: A test of a four-category model.",
+   "year": 1991,
+   "first_author": "Bartholomew",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "61",
+   "page": "226-244",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1991, 'published-online': 1991, 'created': 2005} first_author_registry='Bartholomew'",
+  "checked": "2026-12-10"
+ },
+ "R061": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The episodic buffer: a new component of working memory?",
+   "year": 2000,
+   "first_author": "Baddeley",
+   "container": "Trends in Cognitive Sciences",
+   "volume": "4",
+   "page": "417-423",
+   "type": "journal-article",
+   "publisher": "Elsevier BV"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2000, 'published-print': 2000, 'created': 2002} first_author_registry='Baddeley'",
+  "checked": "2026-12-10"
+ },
+ "R062": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments.",
+   "year": 1999,
+   "first_author": "Kruger",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "77",
+   "page": "1121-1134",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1999, 'published-online': 1999, 'created': 2005} first_author_registry='Kruger'",
+  "checked": "2026-12-10"
+ },
+ "R063": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Framing of Decisions and the Psychology of Choice",
+   "year": 1981,
+   "first_author": "Tversky",
+   "container": "Science",
+   "volume": "211",
+   "page": "453-458",
+   "type": "journal-article",
+   "publisher": "American Association for the Advancement of Science (AAAS)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1981, 'published-print': 1981, 'created': 2006} first_author_registry='Tversky'",
+  "checked": "2026-12-10"
+ },
+ "R064": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Delay of Gratification in Children",
+   "year": 1989,
+   "first_author": "Mischel",
+   "container": "Science",
+   "volume": "244",
+   "page": "933-938",
+   "type": "journal-article",
+   "publisher": "American Association for the Advancement of Science (AAAS)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1989, 'published-print': 1989, 'created': 2006} first_author_registry='Mischel'",
+  "checked": "2026-12-10"
+ },
+ "R065": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Validation of the five-factor model of personality across instruments and observers.",
+   "year": 1987,
+   "first_author": "McCrae",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "52",
+   "page": "81-90",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1987, 'published-online': 1987, 'created': 2005} first_author_registry='McCrae'",
+  "checked": "2026-12-10"
+ },
+ "R066": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "An alternative \"description of personality\": The Big-Five factor structure.",
+   "year": 1990,
+   "first_author": "Goldberg",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "59",
+   "page": "1216-1229",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1990, 'published-online': 1990, 'created': 2005} first_author_registry='Goldberg'",
+  "checked": "2026-12-10"
+ },
+ "R067": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Relationship of Childhood Abuse and Household Dysfunction to Many of the Leading Causes of Death in Adults",
+   "year": 1998,
+   "first_author": "Felitti",
+   "container": "American Journal of Preventive Medicine",
+   "volume": "14",
+   "page": "245-258",
+   "type": "journal-article",
+   "publisher": "Elsevier BV"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1998, 'published-print': 1998, 'created': 2002} first_author_registry='Felitti'",
+  "checked": "2026-12-10"
+ },
+ "R068": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Efficacy of Cognitive Behavioral Therapy: A Review of Meta-analyses",
+   "year": 2012,
+   "first_author": "Hofmann",
+   "container": "Cognitive Therapy and Research",
+   "volume": "36",
+   "page": "427-440",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2012, 'published-print': 2012, 'published-online': 2012, 'created': 2012} first_author_registry='Hofmann'",
+  "checked": "2026-12-10"
+ },
+ "R069": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+   "year": 2013,
+   "first_author": "Button",
+   "container": "Nature Reviews Neuroscience",
+   "volume": "14",
+   "page": "365-376",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2013, 'published-print': 2013, 'published-online': 2013, 'created': 2013} first_author_registry='Button'",
+  "checked": "2026-12-10"
+ },
+ "R070": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The weirdest people in the world?",
+   "year": 2010,
+   "first_author": "Henrich",
+   "container": "Behavioral and Brain Sciences",
+   "volume": "33",
+   "page": "61-83",
+   "type": "journal-article",
+   "publisher": "Cambridge University Press (CUP)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2010, 'published-print': 2010, 'published-online': 2010, 'created': 2010} first_author_registry='Henrich'",
+  "checked": "2026-12-10"
+ },
+ "R071": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences",
+   "year": 2007,
+   "first_author": "Faul",
+   "container": "Behavior Research Methods",
+   "volume": "39",
+   "page": "175-191",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2007, 'published-print': 2007, 'created': 2011} first_author_registry='Faul'",
+  "checked": "2026-12-10"
+ },
+ "R072": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Feeling the future: Experimental evidence for anomalous retroactive influences on cognition and affect.",
+   "year": 2011,
+   "first_author": "Bem",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "100",
+   "page": "407-425",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2011, 'published-online': 2011, 'created': 2011} first_author_registry='Bem'",
+  "checked": "2026-12-10"
+ },
+ "R073": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Grit: Perseverance and passion for long-term goals.",
+   "year": 2007,
+   "first_author": "Duckworth",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "92",
+   "page": "1087-1101",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2007, 'published-online': 2007, 'created': 2007} first_author_registry='Duckworth'",
+  "checked": "2026-12-10"
+ },
+ "R074": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Increases in Depressive Symptoms, Suicide-Related Outcomes, and Suicide Rates Among U.S. Adolescents After 2010 and Links to Increased New Media Screen Time",
+   "year": 2017,
+   "first_author": "Twenge",
+   "container": "Clinical Psychological Science",
+   "volume": "6",
+   "page": "3-17",
+   "type": "journal-article",
+   "publisher": "SAGE Publications",
+   "year_note": "cited year is the print year; registry 'issued' (online) year is 2017"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2017, 'published-print': 2018, 'published-online': 2017, 'created': 2017} first_author_registry='Twenge'",
+  "checked": "2026-12-10"
+ },
+ "R075": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The association between adolescent well-being and digital technology use",
+   "year": 2019,
+   "first_author": "Orben",
+   "container": "Nature Human Behaviour",
+   "volume": "3",
+   "page": "173-182",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2019, 'published-online': 2019, 'created': 2019} first_author_registry='Orben'",
+  "checked": "2026-12-10"
+ },
+ "R076": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Why Most Published Research Findings Are False",
+   "year": 2005,
+   "first_author": "Ioannidis",
+   "container": "PLoS Medicine",
+   "volume": "2",
+   "page": "e124",
+   "type": "journal-article",
+   "publisher": "Public Library of Science (PLoS)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2005, 'published-online': 2005, 'created': 2005} first_author_registry='Ioannidis'",
+  "checked": "2026-12-10"
+ },
+ "R077": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The New Statistics",
+   "year": 2013,
+   "first_author": "Cumming",
+   "container": "Psychological Science",
+   "volume": "25",
+   "page": "7-29",
+   "type": "journal-article",
+   "publisher": "SAGE Publications",
+   "year_note": "cited year is the print year; registry 'issued' (online) year is 2013"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2013, 'published-print': 2014, 'published-online': 2013, 'created': 2013} first_author_registry='Cumming'",
+  "checked": "2026-12-10"
+ },
+ "R078": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The preregistration revolution",
+   "year": 2018,
+   "first_author": "Nosek",
+   "container": "Proceedings of the National Academy of Sciences",
+   "volume": "115",
+   "page": "2600-2606",
+   "type": "journal-article",
+   "publisher": "National Academy of Sciences"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2018, 'published-print': 2018, 'published-online': 2018, 'created': 2018} first_author_registry='Nosek'",
+  "checked": "2026-12-10"
+ },
+ "R079": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Calculating and reporting effect sizes to facilitate cumulative science: a practical primer for t-tests and ANOVAs",
+   "year": 2013,
+   "first_author": "Lakens",
+   "container": "Frontiers in Psychology",
+   "volume": "4",
+   "page": "",
+   "type": "journal-article",
+   "publisher": "Frontiers Media SA"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2013, 'published-online': 2013, 'created': 2013} first_author_registry='Lakens'",
+  "checked": "2026-12-10"
+ },
+ "R080": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places.",
+   "year": 1990,
+   "first_author": "Cialdini",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "58",
+   "page": "1015-1026",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1990, 'published-online': 1990, 'created': 2005} first_author_registry='Cialdini'",
+  "checked": "2026-12-10"
+ },
+ "R081": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Stages and processes of self-change of smoking: Toward an integrative model of change.",
+   "year": 1983,
+   "first_author": "Prochaska",
+   "container": "Journal of Consulting and Clinical Psychology",
+   "volume": "51",
+   "page": "390-395",
+   "type": "journal-article",
+   "publisher": "American Psychological Association (APA)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1983, 'published-online': 1983, 'created': 2006} first_author_registry='Prochaska'",
+  "checked": "2026-12-10"
+ },
+ "R082": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Orienting of Attention",
+   "year": 1980,
+   "first_author": "Posner",
+   "container": "Quarterly Journal of Experimental Psychology",
+   "volume": "32",
+   "page": "3-25",
+   "type": "journal-article",
+   "publisher": "SAGE Publications"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1980, 'published-print': 1980, 'published-online': 1980, 'created': 2007} first_author_registry='Posner'",
+  "checked": "2026-12-10"
+ },
+ "R083": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Does the autistic child have a “theory of mind” ?",
+   "year": 1985,
+   "first_author": "Baron-Cohen",
+   "container": "Cognition",
+   "volume": "21",
+   "page": "37-46",
+   "type": "journal-article",
+   "publisher": "Elsevier BV"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1985, 'published-print': 1985, 'created': 2003} first_author_registry='Baron-Cohen'",
+  "checked": "2026-12-10"
+ },
+ "R084": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Beliefs about beliefs: Representation and constraining function of wrong beliefs in young children's understanding of deception",
+   "year": 1983,
+   "first_author": "Wimmer",
+   "container": "Cognition",
+   "volume": "13",
+   "page": "103-128",
+   "type": "journal-article",
+   "publisher": "Elsevier BV"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1983, 'published-print': 1983, 'created': 2002} first_author_registry='Wimmer'",
+  "checked": "2026-12-10"
+ },
+ "R085": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Statistical Crisis in Science",
+   "year": 2014,
+   "first_author": "Gelman",
+   "container": "American Scientist",
+   "volume": "102",
+   "page": "460",
+   "type": "journal-article",
+   "publisher": "Sigma Xi"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2014, 'published-print': 2014, 'created': 2014} first_author_registry='Gelman'",
+  "checked": "2026-12-10"
+ },
+ "R086": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Attachment and loss.",
+   "year": 1969,
+   "creators": [
+    "Bowlby, John."
+   ],
+   "publisher": [
+    "New York, Basic Books"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R087": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "A secure base : clinical applications of attachment theory /",
+   "year": 1988,
+   "creators": [
+    "Bowlby, John."
+   ],
+   "publisher": [
+    "London : Routledge,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R088": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Social learning theory /",
+   "year": 1977,
+   "creators": [
+    "Bandura, Albert, 1925-"
+   ],
+   "publisher": [
+    "Englewood Cliffs, N.J. : Prentice Hall,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R089": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Social foundations of thought and action : a social cognitive theory /",
+   "year": 1986,
+   "creators": [
+    "Bandura, Albert, 1925-"
+   ],
+   "publisher": [
+    "Englewood Cliffs, N.J. : Prentice-Hall,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R090": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Self-efficacy : the exercise of control /",
+   "year": 1997,
+   "creators": [
+    "Bandura, Albert, 1925-"
+   ],
+   "publisher": [
+    "New York : W.H. Freeman,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R091": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "A theory of cognitive dissonance.",
+   "year": 1957,
+   "creators": [
+    "Festinger, Leon, 1919-1989."
+   ],
+   "publisher": [
+    "Evanston, Ill., Row, Peterson"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R092": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "The origins of intelligence in children;",
+   "year": 1952,
+   "creators": [
+    "Piaget, Jean, 1896-1980."
+   ],
+   "publisher": [
+    "New York, International Universities Press"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R093": {
+  "ok": true,
+  "source": "Open Library",
+  "registry": {
+   "title": "Mind in Society",
+   "authors": [
+    "L. S. Vygotsky"
+   ],
+   "first_publish_year": 1978,
+   "url": "https://openlibrary.org/works/OL8298080W"
+  },
+  "note": "Open Library work lists the cited year; earlier: Library of Congress catalogue (SRU): no matching record",
+  "independent": false,
+  "checked": "2026-12-10"
+ },
+ "R094": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Motivation and personality.",
+   "year": 1954,
+   "creators": [
+    "Maslow, Abraham H. (Abraham Harold)"
+   ],
+   "publisher": [
+    "New York, Harper"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R095": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "On becoming a person; a therapist's view of psychotherapy.",
+   "year": 1961,
+   "creators": [
+    "Rogers, Carl R. (Carl Ransom), 1902-1987."
+   ],
+   "publisher": [
+    "Boston, Houghton Mifflin"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R096": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Science and human behavior.",
+   "year": 1953,
+   "creators": [
+    "Skinner, B. F. (Burrhus Frederic), 1904-1990."
+   ],
+   "publisher": [
+    "New York, Macmillan"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R097": {
+  "ok": true,
+  "source": "Open Library",
+  "registry": {
+   "title": "Thinking, Fast and Slow",
+   "authors": [
+    "Daniel Kahneman"
+   ],
+   "first_publish_year": 2011,
+   "url": "https://openlibrary.org/works/OL15992072W"
+  },
+  "note": "Open Library work lists the cited year; earlier: Library of Congress catalogue (SRU): title/author found but no record dated 2011",
+  "independent": false,
+  "checked": "2026-12-10"
+ },
+ "R098": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Statistical power analysis for the behavioral sciences /",
+   "year": 1988,
+   "creators": [
+    "Cohen, Jacob, 1923-1998."
+   ],
+   "publisher": [
+    "Hillsdale, N.J. : L. Erlbaum Associates,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R099": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Diagnostic and Statistical Manual of Mental Disorders",
+   "year": 2013,
+   "first_author": "American Psychiatric Association",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "monograph",
+   "publisher": "American Psychiatric Association"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2013, 'published-print': 2013, 'published-online': 2014, 'created': 2015} first_author_registry='American Psychiatric Association'",
+  "checked": "2026-12-10"
+ },
+ "R100": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Childhood and society.",
+   "year": 1950,
+   "creators": [
+    "Erikson, Erik H. (Erik Homburger), 1902-1994."
+   ],
+   "publisher": [
+    "New York, Norton"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R101": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "The nature of prejudice.",
+   "year": 1954,
+   "creators": [
+    "Allport, Gordon W. (Gordon Willard), 1897-1967."
+   ],
+   "publisher": [
+    "Cambridge, Mass., Addison-Wesley Pub. Co.,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R102": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Stress, appraisal, and coping /",
+   "year": 1984,
+   "creators": [
+    "Lazarus, Richard S.",
+    "Folkman, Susan."
+   ],
+   "publisher": [
+    "New York : Springer Pub. Co.,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R103": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Cognitive therapy of depression /",
+   "year": 1979,
+   "creators": [
+    "Beck, Aaron T."
+   ],
+   "publisher": [
+    "New York : Guilford Press,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R104": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "The ecology of human development : experiments by nature and design /",
+   "year": 1979,
+   "creators": [
+    "Bronfenbrenner, Urie, 1917-2005."
+   ],
+   "publisher": [
+    "Cambridge, Mass. : Harvard University Press,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R105": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "The presentation of self in everyday life.",
+   "year": 1959,
+   "creators": [
+    "Goffman, Erving, 1922-1982."
+   ],
+   "publisher": [
+    "Garden City, N.Y., Doubleday,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R106": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "The psychology of interpersonal relations.",
+   "year": 1958,
+   "creators": [
+    "Heider, Fritz, 1896-1988."
+   ],
+   "publisher": [
+    "New York, Wiley"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R107": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Obedience to authority; an experimental view.",
+   "year": 1974,
+   "creators": [
+    "Milgram, Stanley."
+   ],
+   "publisher": [
+    "New York, Harper & Row"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R108": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Helplessness : on depression, development, and death /",
+   "year": 1975,
+   "creators": [
+    "Seligman, Martin E. P."
+   ],
+   "publisher": [
+    "San Francisco : W. H. Freeman; New York : trade distributor, Scribner,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R109": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Intrinsic Motivation and Self-Determination in Human Behavior",
+   "year": 1985,
+   "first_author": "Deci",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "book",
+   "publisher": "Springer US"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1985, 'published-print': 1985, 'created': 2013} first_author_registry='Deci'",
+  "checked": "2026-12-10"
+ },
+ "R110": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Flow : the psychology of optimal experience /",
+   "year": 1990,
+   "creators": [
+    "Csikszentmihalyi, Mihaly."
+   ],
+   "publisher": [
+    "New York : Harper & Row,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R111": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Patterns of attachment : a psychological study of the strange situation /",
+   "year": 1978,
+   "creators": [
+    "Ainsworth, Mary D. Salter."
+   ],
+   "publisher": [
+    "Hillsdale, N.J. : Lawrence Erlbaum Associates ; New York : distributed by Halsted Press Division of Wiley,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R112": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "In a different voice : psychological theory and women's development /",
+   "year": 1982,
+   "creators": [
+    "Gilligan, Carol, 1936-"
+   ],
+   "publisher": [
+    "Cambridge, Mass. : Harvard University Press,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R113": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Cognitive psychology.",
+   "year": 1967,
+   "creators": [
+    "Neisser, Ulric."
+   ],
+   "publisher": [
+    "New York, Appleton-Century-Crofts"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R114": {
+  "ok": false,
+  "source": "Open Library",
+  "registry": {
+   "title": "Experimental and quasi-experimental designs for generalized causal inference",
+   "authors": [
+    "Thomas D. Cook",
+    "Donald T. Campbell",
+    "William R. Shadish"
+   ],
+   "first_publish_year": 2001,
+   "url": "https://openlibrary.org/works/OL16277901W"
+  },
+  "note": "work found but 2002 not among publish years; earlier: Library of Congress catalogue (SRU): title/author found but no record dated 2002",
+  "independent": false,
+  "checked": "2026-12-10"
+ },
+ "R115": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Society and the adolescent self-image.",
+   "year": 1965,
+   "creators": [
+    "Rosenberg, Morris."
+   ],
+   "publisher": [
+    "Princeton, N.J., Princeton University Press,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R116": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "The organization of behavior; a neuropsychological theory.",
+   "year": 1949,
+   "creators": [
+    "Hebb, D. O. (Donald Olding)"
+   ],
+   "publisher": [
+    "New York, Wiley,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R117": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "The psychology of personal constructs.",
+   "year": 1955,
+   "creators": [
+    "Kelly, George, 1905-1967."
+   ],
+   "publisher": [
+    "New York, Norton"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R118": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Mindblindness",
+   "year": 1995,
+   "first_author": "Baron-Cohen",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "monograph",
+   "publisher": "The MIT Press"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1995, 'published-print': 1995, 'created': 2019} first_author_registry='Baron-Cohen'",
+  "checked": "2026-12-10"
+ },
+ "R119": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Cognitive-behavioral treatment of borderline personality disorder /",
+   "year": 1993,
+   "creators": [
+    "Linehan, Marsha."
+   ],
+   "publisher": [
+    "New York : Guilford Press,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R120": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Motivational interviewing : helping people change /",
+   "year": 2013,
+   "creators": [
+    "Miller, William R. (William Richard)",
+    "Rollnick, Stephen, 1952-"
+   ],
+   "publisher": [
+    "New York, NY : Guilford Press,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R121": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Acceptance and commitment therapy : an experiential approach to behavior change /",
+   "year": 1999,
+   "creators": [
+    "Hayes, Steven C.",
+    "Strosahl, Kirk, 1950-",
+    "Wilson, Kelly G."
+   ],
+   "publisher": [
+    "New York : Guilford Press,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R122": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Personality and assessment.",
+   "year": 1968,
+   "creators": [
+    "Mischel, Walter."
+   ],
+   "publisher": [
+    "New York, Wiley"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R123": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Publication manual of the American Psychological Association (7th ed.).",
+   "year": 2020,
+   "first_author": "",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "book",
+   "publisher": "American Psychological Association"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2020, 'published-print': 2020, 'created': 2019} first_author_registry=''",
+  "checked": "2026-12-10"
+ },
+ "R124": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Using multivariate statistics /",
+   "year": 2013,
+   "creators": [
+    "Tabachnick, Barbara G., 1936-",
+    "Fidell, Linda S."
+   ],
+   "publisher": [
+    "Boston : Pearson Education,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R125": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Human Memory: A Proposed System and its Control Processes",
+   "year": 1968,
+   "first_author": "Atkinson",
+   "container": "Psychology of Learning and Motivation",
+   "volume": "",
+   "page": "89-195",
+   "type": "book-chapter",
+   "publisher": "Elsevier"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1968, 'published-print': 1968, 'created': 2008} first_author_registry='Atkinson'",
+  "checked": "2026-12-10"
+ },
+ "R126": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Working Memory",
+   "year": 1974,
+   "first_author": "Baddeley",
+   "container": "Psychology of Learning and Motivation",
+   "volume": "",
+   "page": "47-89",
+   "type": "book-chapter",
+   "publisher": "Elsevier"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1974, 'published-print': 1974, 'created': 2008} first_author_registry='Baddeley'",
+  "checked": "2026-12-10"
+ },
+ "R127": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Intuitive Psychologist And His Shortcomings: Distortions in the Attribution Process",
+   "year": 1977,
+   "first_author": "Ross",
+   "container": "Advances in Experimental Social Psychology",
+   "volume": "",
+   "page": "173-220",
+   "type": "book-chapter",
+   "publisher": "Elsevier"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1977, 'published-print': 1977, 'created': 2008} first_author_registry='Ross'",
+  "checked": "2026-12-10"
+ },
+ "R128": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Elaboration Likelihood Model of Persuasion",
+   "year": 1986,
+   "first_author": "Petty",
+   "container": "Advances in Experimental Social Psychology",
+   "volume": "",
+   "page": "123-205",
+   "type": "book-chapter",
+   "publisher": "Elsevier"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1986, 'published-print': 1986, 'created': 2008} first_author_registry='Petty'",
+  "checked": "2026-12-10"
+ },
+ "R129": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Self-Perception Theory",
+   "year": 1972,
+   "first_author": "Bem",
+   "container": "Advances in Experimental Social Psychology",
+   "volume": "",
+   "page": "1-62",
+   "type": "book-chapter",
+   "publisher": "Elsevier"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1972, 'published-print': 1972, 'created': 2008} first_author_registry='Bem'",
+  "checked": "2026-12-10"
+ },
+ "R130": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Universals in the Content and Structure of Values: Theoretical Advances and Empirical Tests in 20 Countries",
+   "year": 1992,
+   "first_author": "Schwartz",
+   "container": "Advances in Experimental Social Psychology",
+   "volume": "",
+   "page": "1-65",
+   "type": "book-chapter",
+   "publisher": "Elsevier"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1992, 'published-print': 1992, 'created': 2008} first_author_registry='Schwartz'",
+  "checked": "2026-12-10"
+ },
+ "R131": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Promotion and Prevention: Regulatory Focus as A Motivational Principle",
+   "year": 1998,
+   "first_author": "Higgins",
+   "container": "Advances in Experimental Social Psychology",
+   "volume": "",
+   "page": "1-46",
+   "type": "book-chapter",
+   "publisher": "Elsevier"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1998, 'published-print': 1998, 'created': 2008} first_author_registry='Higgins'",
+  "checked": "2026-12-10"
+ },
+ "R132": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Psychology of Self-Affirmation: Sustaining the Integrity of the Self",
+   "year": 1988,
+   "first_author": "Steele",
+   "container": "Advances in Experimental Social Psychology",
+   "volume": "",
+   "page": "261-302",
+   "type": "book-chapter",
+   "publisher": "Elsevier"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1988, 'published-print': 1988, 'created': 2008} first_author_registry='Steele'",
+  "checked": "2026-12-10"
+ },
+ "R133": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Multiple Processes by which Attitudes Guide Behavior: The Mode Model as an Integrative Framework",
+   "year": 1990,
+   "first_author": "Fazio",
+   "container": "Advances in Experimental Social Psychology",
+   "volume": "",
+   "page": "75-109",
+   "type": "book-chapter",
+   "publisher": "Elsevier"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1990, 'published-print': 1990, 'created': 2008} first_author_registry='Fazio'",
+  "checked": "2026-12-10"
+ },
+ "R134": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Causes and Consequences of a Need for Self-Esteem: A Terror Management Theory",
+   "year": 1986,
+   "first_author": "Greenberg",
+   "container": "Public Self and Private Self",
+   "volume": "",
+   "page": "189-212",
+   "type": "book-chapter",
+   "publisher": "Springer New York"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1986, 'published-print': 1986, 'created': 2011} first_author_registry='Greenberg'",
+  "checked": "2026-12-10"
+ },
+ "R135": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "The Social psychology of intergroup relations /",
+   "year": 1979,
+   "creators": [
+    "Austin, William G.",
+    "Worchel, Stephen."
+   ],
+   "publisher": [
+    "Monterey, Calif. : Brooks/Cole Pub. Co.,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "container book only (chapter has no DOI): Library of Congress catalogue (SRU): record with matching title/author/year",
+  "scope": "container",
+  "checked": "2026-12-10"
+ },
+ "R136": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Attachment in the preschool years : theory, research, and intervention /",
+   "year": 1990,
+   "creators": [
+    "Greenberg, Mark T.",
+    "Cicchetti, Dante.",
+    "Cummings, E. Mark."
+   ],
+   "publisher": [
+    "Chicago : University of Chicago Press,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "container book only (chapter has no DOI): Library of Congress catalogue (SRU): record with matching title/author/year",
+  "scope": "container",
+  "checked": "2026-12-10"
+ },
+ "R137": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Classical conditioning II: current research and theory.",
+   "year": 1972,
+   "creators": [
+    "Black, Abraham H., ed.",
+    "Prokasy, William F. (William Frederick), 1930- ed.",
+    "McMaster University, Hamilton, Ont."
+   ],
+   "publisher": [
+    "New York, Appleton-Century-Crofts"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "container book only (chapter has no DOI): Library of Congress catalogue (SRU): record with matching title/author/year",
+  "scope": "container",
+  "checked": "2026-12-10"
+ },
+ "R138": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Empirical Exploration of Intrinsic Motivational Processes",
+   "year": 1980,
+   "first_author": "Deci",
+   "container": "Advances in Experimental Social Psychology",
+   "volume": "",
+   "page": "39-80",
+   "type": "book-chapter",
+   "publisher": "Elsevier"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1980, 'published-print': 1980, 'created': 2008} first_author_registry='Deci'",
+  "checked": "2026-12-10"
+ },
+ "R139": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Méthodes nouvelles pour le diagnostic du niveau intellectuel des anormaux",
+   "year": 1904,
+   "first_author": "Binet",
+   "container": "L'année psychologique",
+   "volume": "11",
+   "page": "191-244",
+   "type": "journal-article",
+   "publisher": "PERSEE Program"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1904, 'published-print': 1904, 'created': 2007} first_author_registry='Binet'",
+  "checked": "2026-12-10"
+ },
+ "R140": {
+  "ok": true,
+  "independent": false,
+  "source": "OpenAlex (not independent of the tool)",
+  "registry": {
+   "id": "https://openalex.org/W611828235",
+   "title": "Das Behalten erledigter und unerledigter Handlungen",
+   "year": 1927
+  },
+  "note": "OpenAlex record matches title/author/year; no DOI exists for this article",
+  "checked": "2026-12-10"
+ },
+ "R141": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Untersuchungen zur Lehre von der Gestalt. II",
+   "year": 1923,
+   "first_author": "Wertheimer",
+   "container": "Psychologische Forschung",
+   "volume": "4",
+   "page": "301-350",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1923, 'published-print': 1923, 'created': 2004} first_author_registry='Wertheimer'",
+  "checked": "2026-12-10"
+ },
+ "R142": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Vorsatz, Wille und Bedürfnis",
+   "year": 1926,
+   "first_author": "Lewin",
+   "container": "Psychologische Forschung",
+   "volume": "7",
+   "page": "330-385",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1926, 'published-print': 1926, 'created': 2006} first_author_registry='Lewin'",
+  "checked": "2026-12-10"
+ },
+ "R143": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Directrices para la traducción y adaptación de los tests: segunda edición",
+   "year": 2013,
+   "first_author": "Muñiz",
+   "container": "Psicothema",
+   "volume": "2",
+   "page": "151-157",
+   "type": "journal-article",
+   "publisher": "Grupo Editorial Psicofundación"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2013, 'published-print': 2013, 'created': 2024} first_author_registry='Muñiz'",
+  "checked": "2026-12-10"
+ },
+ "R144": {
+  "ok": true,
+  "source": "Deutsche Nationalbibliothek (SRU)",
+  "registry": {
+   "title": "Über das Gedächtnis – Untersuchungen zur experimentellen Psychologie (vollständige digitalisierte Ausgabe)",
+   "year": 1885,
+   "creators": [
+    "Ebbinghaus, Hermann [Verfasser]"
+   ],
+   "publisher": [
+    "Deutsches Textarchiv (Kernkorpus)"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Deutsche Nationalbibliothek (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R145": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Die Traumdeutung.",
+   "year": 1900,
+   "creators": [
+    "Freud, Sigmund, 1856-1939."
+   ],
+   "publisher": [
+    "Leipzig, F. Deuticke,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year; earlier: Deutsche Nationalbibliothek (SRU): title/author found but no record dated 1900",
+  "checked": "2026-12-10"
+ },
+ "R146": {
+  "ok": true,
+  "source": "Bibliotheque nationale de France (SRU)",
+  "registry": {
+   "title": "La naissance de l'intelligence chez l'enfant / Jean Piaget,...",
+   "year": 1936,
+   "creators": [
+    "Piaget, Jean (1896-1980). Auteur du texte"
+   ],
+   "publisher": [
+    "Delachaux et Niestlé (Neuchâtel)"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Bibliotheque nationale de France (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R147": {
+  "ok": true,
+  "source": "Library of Congress catalogue (SRU)",
+  "registry": {
+   "title": "Intelligenzprüfungen an Menschenaffen.",
+   "year": 1921,
+   "creators": [
+    "Köhler, Wolfgang, 1887-1967."
+   ],
+   "publisher": [
+    "Berlin, J. Springer,"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Library of Congress catalogue (SRU): record with matching title/author/year; earlier: Deutsche Nationalbibliothek (SRU): no matching record",
+  "checked": "2026-12-10"
+ },
+ "R148": {
+  "ok": true,
+  "source": "Bibliotheque nationale de France (SRU)",
+  "registry": {
+   "title": "Le langage et la pensée chez l'enfant / Jean Piaget ; Avec la collaboration de Mlles A. Deslex, G. Guex, H. de Meyenburg, etc. ; Préface de Ed. Claparède",
+   "year": 1923,
+   "creators": [
+    "Piaget, Jean (1896-1980). Auteur du texte",
+    "Deslex, A. (Melle). Auteur du texte",
+    "Guex, G. (Melle). Auteur du texte",
+    "Meyenburg, H. de (Melle). Auteur du texte"
+   ],
+   "publisher": [
+    "Ed. Delachaux et Niestlé (Neuchatel)"
+   ],
+   "title_sim": 1.0
+  },
+  "note": "Bibliotheque nationale de France (SRU): record with matching title/author/year",
+  "checked": "2026-12-10"
+ },
+ "R149": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The Generalizability Crisis",
+   "year": 2019,
+   "first_author": "Yarkoni",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "posted-content",
+   "publisher": "Center for Open Science"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2019, 'created': 2019} first_author_registry='Yarkoni'",
+  "checked": "2026-12-10"
+ },
+ "R150": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Using social and behavioural science to support COVID-19 pandemic response",
+   "year": 2020,
+   "first_author": "Van Bavel",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "posted-content",
+   "publisher": "Center for Open Science"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2020, 'created': 2020} first_author_registry='Van Bavel'",
+  "checked": "2026-12-10"
+ },
+ "R151": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "A Critique of the Random Intercept Cross-Lagged Panel Model",
+   "year": 2021,
+   "first_author": "Lüdtke",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "posted-content",
+   "publisher": "Center for Open Science"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2021, 'created': 2021} first_author_registry='Lüdtke'",
+  "checked": "2026-12-10"
+ },
+ "R152": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "The JASP Guidelines for Conducting and Reporting a Bayesian Analysis",
+   "year": 2019,
+   "first_author": "van Doorn",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "posted-content",
+   "publisher": "Center for Open Science"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2019, 'created': 2019} first_author_registry='van Doorn'",
+  "checked": "2026-12-10"
+ },
+ "R153": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Which Humans?",
+   "year": 2023,
+   "first_author": "Atari",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "posted-content",
+   "publisher": "Center for Open Science"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2023, 'created': 2023} first_author_registry='Atari'",
+  "checked": "2026-12-10"
+ },
+ "R154": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Functional fear predicts public health compliance in the COVID-19 pandemic",
+   "year": 2020,
+   "first_author": "Harper",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "posted-content",
+   "publisher": "Center for Open Science"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2020, 'created': 2020} first_author_registry='Harper'",
+  "checked": "2026-12-10"
+ },
+ "R155": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Sample Size Justification",
+   "year": 2021,
+   "first_author": "Lakens",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "posted-content",
+   "publisher": "Center for Open Science"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2021, 'created': 2021} first_author_registry='Lakens'",
+  "checked": "2026-12-10"
+ },
+ "R156": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Beyond confidence:  Development of a measure assessing the 5C psychological antecedents of vaccination",
+   "year": 2018,
+   "first_author": "Betsch",
+   "container": "",
+   "volume": "",
+   "page": "",
+   "type": "posted-content",
+   "publisher": "Center for Open Science"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2018, 'created': 2018} first_author_registry='Betsch'",
+  "checked": "2026-12-10"
+ },
+ "R157": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Screening psychischer Störungen mit dem “Gesundheitsfragebogen für Patienten (PHQ-D)“",
+   "year": 2004,
+   "first_author": "Gräfe",
+   "container": "Diagnostica",
+   "volume": "50",
+   "page": "171-181",
+   "type": "journal-article",
+   "publisher": "Hogrefe Publishing Group"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2004, 'published-print': 2004, 'created': 2004} first_author_registry='Gräfe'",
+  "checked": "2026-12-10"
+ },
+ "R158": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Emotion Regulation Questionnaire – Eine deutschsprachige Fassung des ERQ von Gross und John",
+   "year": 2009,
+   "first_author": "Abler",
+   "container": "Diagnostica",
+   "volume": "55",
+   "page": "144-152",
+   "type": "journal-article",
+   "publisher": "Hogrefe Publishing Group"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2009, 'published-print': 2009, 'created': 2009} first_author_registry='Abler'",
+  "checked": "2026-12-10"
+ },
+ "R159": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Trierer Inventar zur Erfassung von chronischem Streß (TICS): Skalenkonstruktion, teststatistische Überprüfung und Validierung der Skala Arbeitsüberlastung",
+   "year": 1999,
+   "first_author": "Schulz",
+   "container": "Diagnostica",
+   "volume": "45",
+   "page": "8-19",
+   "type": "journal-article",
+   "publisher": "Hogrefe Publishing Group"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1999, 'published-print': 1999, 'created': 2003} first_author_registry='Schulz'",
+  "checked": "2026-12-10"
+ },
+ "R160": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Diez pasos para la  construcción de un test",
+   "year": 2019,
+   "first_author": "Muñiz",
+   "container": "Psicothema",
+   "volume": "1",
+   "page": "7-16",
+   "type": "journal-article",
+   "publisher": "Grupo Editorial Psicofundación"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2019, 'published-print': 2019, 'created': 2024} first_author_registry='Muñiz'",
+  "checked": "2026-12-10"
+ },
+ "R161": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Estratégias de aprendizagem e desempenho escolar: considerações para a prática educacional",
+   "year": 1999,
+   "first_author": "Boruchovitch",
+   "container": "Psicologia: Reflexão e Crítica",
+   "volume": "12",
+   "page": "361-376",
+   "type": "journal-article",
+   "publisher": "FapUNIFESP (SciELO)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1999, 'published-online': 1999, 'created': 2005} first_author_registry='Boruchovitch'",
+  "checked": "2026-12-10"
+ },
+ "R162": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Consciência metalingüística e alfabetização: um estudo com crianças da primeira série do ensino fundamental",
+   "year": 2003,
+   "first_author": "Barrera",
+   "container": "Psicologia: Reflexão e Crítica",
+   "volume": "16",
+   "page": "491-502",
+   "type": "journal-article",
+   "publisher": "FapUNIFESP (SciELO)"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2003, 'published-online': 2003, 'created': 2007} first_author_registry='Barrera'",
+  "checked": "2026-12-10"
+ },
+ "R163": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Une base de données lexicales du français contemporain sur internet : LEXIQUE™//A lexical database for contemporary french : LEXIQUE™",
+   "year": 2001,
+   "first_author": "New",
+   "container": "L'année psychologique",
+   "volume": "101",
+   "page": "447-462",
+   "type": "journal-article",
+   "publisher": "PERSEE Program"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 2001, 'published-print': 2001, 'created': 2007} first_author_registry='New'",
+  "checked": "2026-12-10"
+ },
+ "R164": {
+  "ok": true,
+  "source": "doi.org (CSL-JSON)",
+  "registry": {
+   "title": "Le concept de coping",
+   "year": 1992,
+   "first_author": "Paulhan",
+   "container": "L'année psychologique",
+   "volume": "92",
+   "page": "545-557",
+   "type": "journal-article",
+   "publisher": "PERSEE Program"
+  },
+  "title_sim": 1.0,
+  "year_match": true,
+  "author_match": true,
+  "note": "title_sim=1.00 years_registry={'issued': 1992, 'published-print': 1992, 'created': 2007} first_author_registry='Paulhan'",
+  "checked": "2026-12-10"
+ }
+}
