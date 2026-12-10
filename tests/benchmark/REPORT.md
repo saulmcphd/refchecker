@@ -39,6 +39,7 @@
 | Non-English sources flagged | 4/18 (22.2%) | **0/18** |
 | APA reference list read without an LLM | 0/224 | **224/224** |
 | Retracted papers flagged | 0/6 | **6/6** (0/3 controls) |
+| Plain-language reason and confidence level per reference | none | **all references** |
 
 Detection of corrupted references, counting any flag:
 
@@ -91,6 +92,28 @@ Each change is on its own branch, has tests, and passes the full test suite. The
 - This is shown as a warning, with the notice's DOI and its source.
 - A work without a notice is never called "not retracted".
 
+**7. `feature/plain-language-results`**
+
+- Every result now carries a confidence level (high / medium / low / not found), one plain sentence, and the closest record found.
+  - For example: "Found in CrossRef. Minor differences: the year (you cited 1977; the record says 1974)."
+- A "not found" result says explicitly that this alone does not mean the reference was invented.
+- A match confirmed only by a library catalogue counts as "medium", because fewer details can be compared there.
+- The sentence is shown in the CLI, stored in the CLI report records, and included in the WebUI result payload and reference card.
+- The deterministic author-mismatch message no longer says "likely … fabricated paper".
+
+Confidence level against the ground truth (combined run, `results/combined_plain.jsonl`):
+
+| | High | Medium | Low | Not found |
+|---|---|---|---|---|
+| Real (163) | 143 | 19 | 1 | 0 |
+| Fabricated (12) | 0 | 0 | 0 | 12 |
+| Wrong DOI (12) | 0 | 0 | 12 | 0 |
+| Swapped authors (12) | 3 | 0 | 8 | 1 |
+| Wrong journal (12) | 1 | 11 | 0 | 0 |
+| Wrong year (12) | 0 | 12 | 0 | 0 |
+
+Most of the 19 "medium" real references are books confirmed through Open Library. The one "low" real reference is R054, my own data-entry error.
+
 How much each change helped on its own:
 
 | Change (each measured on the same cache) | Real refs flagged, strict |
@@ -112,7 +135,7 @@ The broader review rule made things slightly *worse* on its own (12.9% → 13.5%
 - **Two real references are still flagged.**
   - R054 is my own data-entry error: I listed 10 of its 64 authors and ended with "&", so the flag is correct.
   - R112 (Gilligan, 1982) gets a year warning because Semantic Scholar holds the 2009 edition, and Open Library's records did not settle it.
-- **Wording still needs work.** Results do not yet include a plain-language reason or confidence level. The existing deterministic message for big author mismatches still says the reference "likely cites a different or fabricated paper", which breaks the "not found ≠ fabricated" rule.
+- **The web reference card change is untested.** It adds one small line, but I did not run the frontend test suite, which needs `npm install`. LLM-generated explanations (used only when an LLM key is set) were not reviewed for "fabricated" wording.
 - **The WebUI does not yet show retraction warnings with special styling.** They appear as ordinary warnings.
 - **Some ground truth overlaps with the tool's sources.** Three references were confirmed only through Open Library or OpenAlex, which the tool also uses. Retraction labels rely on Crossref and OpenAlex, which both draw on Retraction Watch.
 - **The benchmark is small and narrow.** It covers 224 references, all in psychology. Live APIs change, so a re-run can differ by a row or two.
@@ -129,7 +152,7 @@ The broader review rule made things slightly *worse* on its own (12.9% → 13.5%
 
 **Suggested PR order:**
 
-1. Crossref subtitle
+1. Crossref subtitle, and the plain-language wording fix
 2. Book-review guard
 3. Open Library fallback
 4. Retraction flags

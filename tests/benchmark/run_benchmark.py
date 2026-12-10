@@ -99,7 +99,14 @@ def check_one(checker, ref):
     status, types = classify(errors, hall)
     msgs = [e.get("error_details") or e.get("warning_details") or e.get("info_details") or "" for e in errors]
     v = verified or {}
+    try:  # present only in source trees that have the plain-language module
+        from refchecker.core.plain_language import explain_reference
+        explained = explain_reference(ref, verified, errors, hall)
+    except ImportError:
+        explained = {}
     return dict(
+        confidence=explained.get("confidence"),
+        plain_summary=explained.get("summary"),
         status=status,
         types=types,
         messages=[m for m in msgs if m],
