@@ -413,6 +413,12 @@ class ParallelReferenceProcessor:
             # Display all non-unverified errors and warnings
             self.base_checker._display_non_unverified_errors(result.errors, debug_mode=False, print_output=True)
 
+        # Skip when an LLM web search confirmed the work: the "not found"
+        # wording would contradict the confirmation printed above.
+        display_plain = getattr(self.base_checker, '_display_plain_summary', None)
+        if display_plain and not llm_confirmed_without_checker_data:
+            display_plain(reference, result.verified_data, result.errors, result.hallucination_assessment)
+
         # Show timing info for slow references
         if result.processing_time > 5.0:
             logger.debug(f"Reference {result.index + 1} took {result.processing_time:.2f}s to verify: {reference.get('title', 'Untitled')}")

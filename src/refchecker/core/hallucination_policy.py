@@ -741,8 +741,10 @@ def check_author_hallucination(error_entry: Dict[str, Any]) -> Optional[Dict[str
             overlap_desc = 'Less than half of the cited authors match'
         return {
             'verdict': 'LIKELY',
-            'explanation': f'{overlap_desc} the actual authors — '
-                           f'the reference likely cites a different or fabricated paper.',
+            'explanation': f'{overlap_desc} the authors of the matching record. '
+                           f'The citation may point to a different work, mix up two works, '
+                           f'or be invented; a database error is also possible. '
+                           f'Check it against the original source.',
             'web_search': None,
             'author_overlap': overlap,
         }

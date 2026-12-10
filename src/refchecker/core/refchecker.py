@@ -7209,6 +7209,11 @@ class ArxivReferenceChecker:
 
             # Add to dataset and handle all errors
             error_entry_record = self.add_error_to_dataset(paper, reference, errors, reference_url, verified_data)
+            if isinstance(error_entry_record, dict):
+                from refchecker.core.plain_language import explain_reference
+                error_entry_record['plain_language'] = explain_reference(
+                    reference, verified_data, errors, precomputed_hallucination,
+                )
             error_entry_index = len(self.errors) - 1 if error_entry_record is not None else None
             paper_errors.extend(errors)
             
@@ -7258,7 +7263,22 @@ class ArxivReferenceChecker:
                     error_entry_index=error_entry_index,
                     reference_url=reference_url,
                 )
-    
+
+            assessment = (error_entry_record or {}).get('hallucination_assessment') if isinstance(error_entry_record, dict) else None
+            self._display_plain_summary(reference, verified_data, errors, assessment, debug_mode, print_output)
+
+    def _display_plain_summary(self, reference, verified_data, errors, assessment=None,
+                               debug_mode=False, print_output=True):
+        """Print the confidence level and a plain-language reason for a
+        flagged reference (shared by the sequential and parallel printers)."""
+        if debug_mode or not print_output or not errors:
+            return
+        from refchecker.core.plain_language import explain_reference
+        explained = explain_reference(reference, verified_data, errors, assessment)
+        if explained['confidence'] == 'high':
+            return
+        print(f"       In plain words ({explained['label']}): {explained['summary']}")
+
     def _has_arxiv_id_error(self, errors):
         """Check if there's an ArXiv ID error in the error list"""
         if not errors:
